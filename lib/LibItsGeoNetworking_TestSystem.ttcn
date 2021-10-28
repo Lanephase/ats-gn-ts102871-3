@@ -60,7 +60,7 @@ module LibItsGeoNetworking_TestSystem {
             group nt2Ports {
                 
                 /**
-                 * @desc NT2 GeoNetworking Port (GeoNetworking/G5)
+                 * @desc NT2 GeoNetworking Port (GeoNetworking/RadioNetwork)
                  */
                 type port GeoNetworkingPort message {
                     in GeoNetworkingInd;

@@ -1,11 +1,3 @@
-/**
- *  @author      ETSI / STF405 / STF449 / STF484 / STF517 / STF 538
- *  @desc        Module containing functions for GeoNetworking
- *  @copyright   ETSI Copyright Notification
- *               No part may be reproduced except as authorized by written permission.
- *               The copyright and the foregoing restriction extend to reproduction in all media.
- *               All rights reserved.
- */
 module LibItsGeoNetworking_EncdecDeclarations {
     
     import from LibItsGeoNetworking_TypesAndValues all;
