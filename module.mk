@@ -21,7 +21,6 @@ modules :=  lib \
             /ccsrc/Protocols/UpperTester \
             /ccsrc/Protocols/Security \
             /ccsrc/Protocols/Pcap \
-            /ccsrc/geospacial
 
 #            ../../ccsrc/Protocols/BTP \
 #            ../../ccsrc/Protocols/Http \
