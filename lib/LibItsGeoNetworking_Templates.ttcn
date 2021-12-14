@@ -35,7 +35,6 @@ module LibItsGeoNetworking_Templates {
     //import from LibItsIpv6OverGeoNetworking_Templates all;
     
     // AtsGeoNetworking
-    import from LibItsGeoNetworking_TestSystem all;
     import from LibItsGeoNetworking_TypesAndValues all;
     import from LibItsGeoNetworking_Pixits all;
 //    import from LibItsGeoNetworking_EncdecDeclarations all;

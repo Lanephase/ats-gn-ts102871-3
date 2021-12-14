@@ -4,10 +4,13 @@ sources := \
             ItsGeoNetworking_TpFunctions.ttcn \
 
 modules :=  lib \
+            lib_system \
             ../LibCommon \
             ../LibIts  \
             ../AtsIPv6OverGeoNetworking/lib \
+            ../AtsIPv6OverGeoNetworking/lib_system \
             ../AtsSecurity/lib \
+            ../AtsSecurity/lib_system \
             /ccsrc/Ports/LibIts_ports \
             /ccsrc/Ports/LibIts_ports/GN_ports \
             /ccsrc/Ports/LibIts_ports/IPv6oGN_ports \
@@ -21,10 +24,3 @@ modules :=  lib \
             /ccsrc/Protocols/UpperTester \
             /ccsrc/Protocols/Security \
             /ccsrc/Protocols/Pcap \
-
-#            ../../ccsrc/Protocols/BTP \
-#            ../../ccsrc/Protocols/Http \
-#            ../../ccsrc/Protocols/DENM \
-#            ../../ccsrc/Protocols/IVIM \
-#            ../../ccsrc/Protocols/MapemSpatem \
-#            ../../ccsrc/Protocols/SremSsem \

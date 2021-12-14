@@ -1,7 +1,6 @@
 module LibItsGeoNetworking_EncdecDeclarations {
     
     import from LibItsGeoNetworking_TypesAndValues all;
-    import from LibItsGeoNetworking_TestSystem all;
     
     external function fx_enc_GeoNetworkingReq (GeoNetworkingReq p) return bitstring
         with {extension "prototype(convert) encode(LibIts_Interface)"}

@@ -129,43 +129,6 @@ module LibItsGeoNetworking_TestSystem {
         
     } // End of component ItsGeoNetworking
     
-    group networkAndTransportPrimitives {
-        
-        group nt2Primitives {
-            
-            /**
-             * @desc NT2 GeoNetworking Indication Primitive
-             */
-            type record GeoNetworkingInd {
-                GeoNetworkingPdu    msgIn,
-                MacAddress          macDestinationAddress,
-                Bit256              ssp optional,
-                UInt32              its_aid optional
-            } with {
-                //encode "RAW"; 
-                variant "FIELDORDER(msb)" 
-            }
-            
-            /**
-             * @desc NT2 GeoNetworking Request Primitive
-             */
-            type record GeoNetworkingReq {
-                GeoNetworkingPdu    msgOut,
-                MacAddress          macDestinationAddress,
-                UInt32              its_aid
-            } with {
-                //encode "RAW"; 
-                 variant "FIELDORDER(msb)" 
-            }
-            
-        } // end nt2Primitives
-        
-    } // End of group networkAndTransportPrimitives
-    with {
-        variant ""
-        encode "LibIts_Interface"
-    } // end interfacePrimitives
-    
     group misc {
         
         type record ComponentEntry {

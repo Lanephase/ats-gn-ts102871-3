@@ -15,6 +15,10 @@ module LibItsGeoNetworking_TypesAndValues {
   import from LibCommon_BasicTypesAndValues all;
   import from LibCommon_DataStrings all;
     
+  // LibItsCommon
+  import from LibItsCommon_TypesAndValues all;
+  import from LibItsExternal_TypesAndValues all;
+
   // LibIts
   import from EtsiTs103097Module language "ASN.1:1997" all;
     
@@ -1169,12 +1173,50 @@ module LibItsGeoNetworking_TypesAndValues {
     with {
       encode(gnAddress) "LibItsGeoNetworking"
       };
-        
+
   } // end acPrimitives
   with {
     variant ""
     encode "AdapterControl"
     }
+
+    group networkAndTransportPrimitives {
+
+        group nt2Primitives {
+
+            /**
+             * @desc NT2 GeoNetworking Indication Primitive
+             */
+            type record GeoNetworkingInd {
+                GeoNetworkingPdu    msgIn,
+                MacAddress          macDestinationAddress,
+                Bit256              ssp optional,
+                UInt32              its_aid optional
+            } with {
+                //encode "RAW"; 
+                variant "FIELDORDER(msb)" 
+            }
+
+            /**
+             * @desc NT2 GeoNetworking Request Primitive
+             */
+            type record GeoNetworkingReq {
+                GeoNetworkingPdu    msgOut,
+                MacAddress          macDestinationAddress,
+                UInt32              its_aid
+            } with {
+                //encode "RAW"; 
+                 variant "FIELDORDER(msb)" 
+            }
+
+        } // end nt2Primitives
+
+    } // End of group networkAndTransportPrimitives
+    with {
+        variant ""
+        encode "LibIts_Interface"
+    } // end interfacePrimitives
+
 }
 with {
   variant ""
