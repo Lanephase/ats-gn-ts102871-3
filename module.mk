@@ -23,4 +23,5 @@ modules :=  lib \
             /ccsrc/Protocols/GeoNetworking \
             /ccsrc/Protocols/UpperTester \
             /ccsrc/Protocols/Security \
+            /ccsrc/Protocols/ETH \
             /ccsrc/Protocols/Pcap \
