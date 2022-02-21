@@ -25,3 +25,5 @@ modules :=  lib \
             /ccsrc/Protocols/Security \
             /ccsrc/Protocols/ETH \
             /ccsrc/Protocols/Pcap \
+            ../modules/titan.TestPorts.Common_Components.Abstract_Socket \
+
