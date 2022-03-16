@@ -102,6 +102,9 @@ module LibItsGeoNetworking_TestSystem {
         port UpperTesterPort utPort;
         port AdapterControlPort acPort;
         
+        // NT2 ports
+        port GeoNetworkingPort geoNetworkingPort;
+        
         // UT indications
         var UtGnEventIndList vc_utInds := {};
         
@@ -115,9 +118,6 @@ module LibItsGeoNetworking_TestSystem {
      * @desc Test component for ITS Network and Transport layer
      */
     type component ItsGeoNetworking extends ItsBaseGeoNetworking {
-        
-        // NT2 ports
-        port GeoNetworkingPort geoNetworkingPort;
         
         //variables for Gn
         var UInt16 vc_localSeqNumber := 0; 

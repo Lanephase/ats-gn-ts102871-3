@@ -106,7 +106,7 @@ module ItsGeoNetworking_TpFunctions {
                 // Preamble
                 f_prNeighbour();
                 v_gnPacket := m_geoNwPdu(m_geoNwShbPacket(v_longPosVectorNodeB));
-                
+                v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
                 f_sendGeoNetMessage(valueof(m_geoNwReq_linkLayerBroadcast(v_gnPacket)));
                 
                 f_sleep(PX_TAC);
@@ -373,15 +373,14 @@ module ItsGeoNetworking_TpFunctions {
                     // Local variables
                     var LongPosVector v_longPosVectorNodeB := f_getPosition(c_compNodeB);
                     var UInt8 v_hopLimit := f_getDefaultHopLimit();
+                    var template (value) GeoNetworkingPdu v_gnPacket;
                     
                     // Preamble
                     f_prNeighbour();
                     f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                     
                     // Test Body
-                    f_sendGeoNetMessage(
-                        valueof(m_geoNwReq_linkLayerBroadcast(
-                            m_geoNwPdu(
+                    v_gnPacket := m_geoNwPdu(
                                 m_geoNwTsbPacket(
                                     vc_localSeqNumber,
                                     v_longPosVectorNodeB,
@@ -389,9 +388,9 @@ module ItsGeoNetworking_TpFunctions {
                                 ),
                                 -,
                                 v_hopLimit
-                            )
-                        )
-                    ));
+                            );
+                    v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
+                    f_sendGeoNetMessage(valueof(m_geoNwReq_linkLayerBroadcast(v_gnPacket)));
                     
                     tc_noac.start;
                     alt {
@@ -1387,10 +1386,13 @@ module ItsGeoNetworking_TpFunctions {
                  * @desc    Function including second preamble part (TC_GEONW_PON_LOT_BV_03)
                  */
                 function f_TP_GEONW_PON_LOT_BV_03_pre_2(in template (value) GnNonSecuredPacket p_packet) runs on ItsGeoNetworking {
-                    
+                    var template (value) GeoNetworkingPdu v_gnPacket;
+                   
                     //preamble part II
+                    v_gnPacket := m_geoNwPdu(p_packet, -, c_hopLimit1);
+                    v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
                     f_sendGeoNetMessage(
-                        valueof(m_geoNwReq_linkLayerBroadcast(m_geoNwPdu(p_packet, -, c_hopLimit1)))
+                        valueof(m_geoNwReq_linkLayerBroadcast(v_gnPacket))
                     );
                     f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                 } // End of function f_TP_GEONW_PON_LOT_BV_03_pre_2
@@ -1582,6 +1584,7 @@ module ItsGeoNetworking_TpFunctions {
                     // Local variables
                     var LongPosVector v_longPosVectorNodeB;
                     var LongPosVector v_obsoleteLongPosVectorNodeB;
+                    var template (value) GeoNetworkingPdu v_gnPacket;
                 
                     // Test control
                     if (not PICS_GN_TSB_DST) {
@@ -1722,8 +1725,11 @@ module ItsGeoNetworking_TpFunctions {
                  * @desc    Function including second preamble part (TC_GEONW_PON_LOT_BV_05)
                  */
                 function f_TP_GEONW_PON_LOT_BV_05_pre_2(in template (value) GnNonSecuredPacket p_packet) runs on ItsGeoNetworking {
-                    
+                    var template (value) GeoNetworkingPdu v_gnPacket;
+                   
                     //preamble part II
+                    v_gnPacket := m_geoNwPdu(p_packet);
+                    v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
                     f_sendGeoNetMessage(
                         valueof(m_geoNwReq_linkLayerBroadcast(m_geoNwPdu(p_packet)))
                     );
@@ -5782,15 +5788,14 @@ module ItsGeoNetworking_TpFunctions {
                     
                     // Local variables
                     var LongPosVector v_longPosVectorNodeC := f_getPosition(c_compNodeC);
-                    
+                    var template (value) GeoNetworkingPdu v_gnPacket;
+                   
                     // Preamble
                     f_prNonNeighbour();
                     f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                     
                     // Test Body
-                    f_sendGeoNetMessage(
-                        valueof(m_geoNwReq_linkLayerBroadcast(
-                            m_geoNwPdu(
+                    v_gnPacket := m_geoNwPdu(
                                 m_geoNwTsbPacket(
                                     vc_localSeqNumber,
                                     v_longPosVectorNodeC,
@@ -5799,9 +5804,9 @@ module ItsGeoNetworking_TpFunctions {
                                 ),
                                 -,
                                 c_defaultHopLimit
-                            )
-                        )
-                    ));
+                            );
+                    v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
+                    f_sendGeoNetMessage(valueof(m_geoNwReq_linkLayerBroadcast(v_gnPacket)));
                     
                     tc_ac.start;
                     alt {
@@ -5908,6 +5913,7 @@ module ItsGeoNetworking_TpFunctions {
                 // Local variables
                 var LongPosVector v_longPosVectorIut;
                 var LongPosVector v_longPosVectorNodeB;
+                var template (value) GeoNetworkingPdu v_gnPacket;
                 var GeoNetworkingInd v_geoNetInd;
                 var GN_Address v_iutGnAddress := valueof(m_dummyGnAddr);
                 
@@ -5950,7 +5956,9 @@ module ItsGeoNetworking_TpFunctions {
                 
                 // Test Body
                 v_longPosVectorNodeB.gnAddr := v_iutGnAddress;
-                f_sendGeoNetMessage(valueof(m_geoNwReq_linkLayerBroadcast(m_geoNwPdu(m_geoNwShbPacket(v_longPosVectorNodeB), -, c_hopLimit1))));
+                v_gnPacket := m_geoNwPdu(m_geoNwShbPacket(v_longPosVectorNodeB), -, c_hopLimit1);
+                v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
+                f_sendGeoNetMessage(valueof(m_geoNwReq_linkLayerBroadcast(v_gnPacket)));
                 
                 f_sleep(0.5);
                 
@@ -13136,24 +13144,23 @@ module ItsGeoNetworking_TpFunctions {
                     
                     // Local variables
                     var LongPosVector v_longPosVectorNodeB := f_getPosition(c_compNodeB);
+                    var template (value) GeoNetworkingPdu v_gnPacket;
                     
                     // Preamble
                     f_prNeighbour();
                     f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                     
                     // Test Body
-                    f_sendGeoNetMessage(
-                        m_geoNwReq_linkLayerBroadcast(
-                            m_geoNwPdu(
+                    v_gnPacket := m_geoNwPdu(
                                 m_geoNwTsbPacket(
                                                 vc_localSeqNumber,
                                     v_longPosVectorNodeB
                                             ),
                                             -,
                                             c_defaultHopLimit
-                            )
-                        )
-                                        );
+                            );
+                    v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
+                    f_sendGeoNetMessage(m_geoNwReq_linkLayerBroadcast(v_gnPacket));
                     
                     tc_ac.start;
                     alt {
@@ -13268,15 +13275,14 @@ module ItsGeoNetworking_TpFunctions {
                     
                     // Local variables
                     var LongPosVector v_longPosVectorNodeB := f_getPosition(c_compNodeB);
+                    var template (value) GeoNetworkingPdu v_gnPacket;
                 
-                // Preamble
-                f_prNeighbour();
-                f_selfOrClientSyncAndVerdict(c_prDone, e_success);
-                
-                // Test Body
-                    f_sendGeoNetMessage(
-                        m_geoNwReq_linkLayerBroadcast(
-                            m_geoNwPdu(
+                    // Preamble
+                    f_prNeighbour();
+                    f_selfOrClientSyncAndVerdict(c_prDone, e_success);
+                    
+                    // Test Body
+                    v_gnPacket := m_geoNwPdu(
                                 m_geoNwTsbPacket(
                                             vc_localSeqNumber,
                                     v_longPosVectorNodeB,
@@ -13284,9 +13290,9 @@ module ItsGeoNetworking_TpFunctions {
                                 ),
                                 -,
                                 c_defaultHopLimit
-                            )
-                        )
-                    );
+                            );
+                    v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
+                    f_sendGeoNetMessage(m_geoNwReq_linkLayerBroadcast(v_gnPacket));
                     
                     tc_ac.start;
                     alt {
@@ -13438,25 +13444,24 @@ module ItsGeoNetworking_TpFunctions {
                     
                     // Local variables
                     var LongPosVector v_longPosVectorNodeB := f_getPosition(c_compNodeB);
+                    var template (value) GeoNetworkingPdu v_gnPacket;
                     
                     // Preamble
                     f_prNeighbour();
                     f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                     
                     // Test Body
-                    f_sendGeoNetMessage(
-                        m_geoNwReq_linkLayerBroadcast(
-                            m_geoNwPdu(
+                    v_gnPacket := m_geoNwPdu(
                                 m_geoNwTsbPacket(
                                     vc_localSeqNumber,
                                     v_longPosVectorNodeB
                                 ),
                                 -,
                                 1
-                            )
-                        )
-                    );
-                            f_selfOrClientSyncAndVerdict(c_tbDone, e_success);
+                            );
+                    v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
+                    f_sendGeoNetMessage(m_geoNwReq_linkLayerBroadcast(v_gnPacket));
+                    f_selfOrClientSyncAndVerdict(c_tbDone, e_success);
                     
                     // Postamble
                     f_poNeighbour();
@@ -13538,6 +13543,7 @@ module ItsGeoNetworking_TpFunctions {
                                             v_longPosVectorNodeB
                                         )
                                     );
+                v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
                 f_sendGeoNetMessage(m_geoNwReq_linkLayerBroadcast(v_gnPacket));
                 
                 f_sleep(PX_TAC);
@@ -13619,7 +13625,7 @@ module ItsGeoNetworking_TpFunctions {
                                       -,
                                       c_defaultHopLimit
                                   );
-                    
+                    v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
                     f_sendGeoNetMessage(m_geoNwReq_linkLayerBroadcast(valueof(v_gnPacket)));
                     v_gnPacket.basicHeader.routerHopLimit := ?;
                     tc_noac.start;
@@ -13785,6 +13791,7 @@ module ItsGeoNetworking_TpFunctions {
                                             -,
                                             c_defaultHopLimit
                                         );
+                    v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
                     f_sendGeoNetMessage(m_geoNwReq_linkLayerBroadcast(valueof(v_gnPacket)));
                     
                     tc_ac.start;
@@ -14037,12 +14044,13 @@ module ItsGeoNetworking_TpFunctions {
                 
                 // Test adapter configuration
                     
-                    // Preamble
-                    f_prNeighbour();
-                    f_selfOrClientSyncAndVerdict(c_prDone, e_success);
-                    
-                    // Test Body                    
+                // Preamble
+                f_prNeighbour();
+                f_selfOrClientSyncAndVerdict(c_prDone, e_success);
+                
+                // Test Body                    
                 v_gnPacket := m_geoNwPdu(m_geoNwShbPacket(v_longPosVectorNodeB));
+                v_gnPacket.gnPacket.packet.payload := f_adapPayload(valueof(v_gnPacket.gnPacket.packet.payload));
                 f_sendGeoNetMessage(m_geoNwReq_linkLayerBroadcast(v_gnPacket));
                 
                 f_sleep(PX_TAC);

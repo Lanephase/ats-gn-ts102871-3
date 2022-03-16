@@ -220,6 +220,8 @@ module LibItsGeoNetworking_Functions {
       var ItsGeoNetworking v_component;
       var integer i;
             
+      log(">>> f_cf02Up: p_mainUtComponent: ", p_mainUtComponent);
+
       // Select components
       vc_componentTable := {{c_compNodeB, omit}, {c_compNodeD, omit}};
             
@@ -231,6 +233,7 @@ module LibItsGeoNetworking_Functions {
       // Map & Connect
       map(self:acPort, system:acPort);
       map(self:utPort, system:utPort);
+      map(self:geoNetworkingPort, system:geoNetworkingPort);
       connect(self:syncPort, mtc:syncPort);
       for(i:=0; i < lengthof(vc_componentTable); i:=i+1) {
         map(vc_componentTable[i].gnComponent:acPort, system:acPort);
@@ -247,10 +250,12 @@ module LibItsGeoNetworking_Functions {
         f_initialiseSecuredMode();
                 
         // MTC intializes IUT
+        log("f_cf02Up: start f_initialState for: ", p_mainUtComponent);
         f_initialState(p_scenario);
       }
       else {
-      v_component := f_getComponent(p_mainUtComponent);
+        v_component := f_getComponent(p_mainUtComponent);
+        log("f_cf02Up: start f_initialState for: ", p_mainUtComponent);
         v_component.start(f_initialState(p_scenario));
         v_component.done;
       }
@@ -291,6 +296,7 @@ module LibItsGeoNetworking_Functions {
       }
       unmap(self:acPort, system:acPort);
       unmap(self:utPort, system:utPort);
+      unmap(self:geoNetworkingPort, system:geoNetworkingPort);
       disconnect(self:syncPort, mtc:syncPort);
             
         } // End of function f_cf02Down
@@ -1664,7 +1670,7 @@ module LibItsGeoNetworking_Functions {
       
       f_acLoadScenario(p_scenario);
       f_acStartScenario();
-            f_acAwaitTimeInRunningScenario(f_getTimeForGpsFix());
+      f_acAwaitTimeInRunningScenario(f_getTimeForGpsFix());
     }
         
     /**
@@ -1706,7 +1712,7 @@ module LibItsGeoNetworking_Functions {
                                       ) runs on ItsGeoNetworking return FncRetCode {
       var FncRetCode v_ret := e_error;
       var GeoNetworkingInd v_msg;
-            
+      
       f_sendGeoNetMessage(
                           valueof(
                                   m_geoNwReq_linkLayerBroadcast(
@@ -2613,7 +2619,25 @@ module LibItsGeoNetworking_Functions {
   } // End of group altSteps
     
   group waitingHelpers {
-        
+    
+    /**
+     * @desc  Adapt the GN payload in case of BTP-A/B
+     * @return The adapated GN payload if PX_GN_UPPER_LAYER is set to BTP-A/B, the unchanged payload otherwise
+     */
+    function  f_adapPayload(
+                            in GnRawPayload p_payload,
+                            in integer p_dest_port := 0,
+                            in integer p_info_port := 0
+                            ) return GnRawPayload {
+
+      if ((PX_GN_UPPER_LAYER == e_btpA) or (PX_GN_UPPER_LAYER == e_btpB)) {
+        var GnRawPayload v_btp_payload := int2oct(p_dest_port, 2) & int2oct(p_info_port, 2); // Add BTP payload
+        return v_btp_payload & p_payload;
+      }
+
+      return p_payload;
+    }
+
     /**
      * @desc  Wait for GN message with security containing certificate as a signer info
      * @return the certificate used for sign received message
