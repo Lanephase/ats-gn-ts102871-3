@@ -18,6 +18,9 @@ module ItsGeoNetworking_TpFunctions {
     import from LibCommon_VerdictControl all;
     import from LibCommon_Sync all;
     
+    // LibHelpers
+    import from LibHelpers_Functions all;
+
     // LibItsCommon
     import from LibItsCommon_Functions all;
     

@@ -15,6 +15,9 @@ module LibItsGeoNetworking_Templates {
     import from LibCommon_BasicTypesAndValues all;
     import from LibCommon_DataStrings all;
     
+    // LibHelpers
+    import from LibHelpers_Functions all;
+
     // LibIts
     import from EtsiTs103097Module language "ASN.1:1997" all;
     
@@ -22,22 +25,12 @@ module LibItsGeoNetworking_Templates {
     import from LibItsCommon_TypesAndValues all;
     import from LibItsExternal_TypesAndValues all;
     
-    // LibItsBtp
-    //    import from LibItsBtp_Templates all;
-//    import from LibItsBtp_EncdecDeclarations all;
-    
     // LibItsSecurity
     import from LibItsSecurity_TypesAndValues all;
-//    import from LibItsSecurity_Pixits all;
-    
-    // LibItsIpv6OverGeoNetworking
-    //import from LibItsIpv6OverGeoNetworking_TypesAndValues all;
-    //import from LibItsIpv6OverGeoNetworking_Templates all;
     
     // AtsGeoNetworking
     import from LibItsGeoNetworking_TypesAndValues all;
     import from LibItsGeoNetworking_Pixits all;
-//    import from LibItsGeoNetworking_EncdecDeclarations all;
     
     group geoNwPrimitivesTemplates {
         

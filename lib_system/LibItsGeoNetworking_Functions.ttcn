@@ -17,7 +17,10 @@ module LibItsGeoNetworking_Functions {
   import from LibCommon_VerdictControl all;
   import from LibCommon_Sync all;
   import from LibCommon_Time all;
-    
+
+  // LibHelpers
+  import from LibHelpers_Functions all;
+
   // LibIts
   import from Ieee1609Dot2BaseTypes language "ASN.1:1997" all;
   import from Ieee1609Dot2 language "ASN.1:1997" all;
