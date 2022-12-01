@@ -1898,7 +1898,7 @@ module ItsGeoNetworking_TpFunctions {
                 f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                 
                 // Test Body
-                if ( not  f_utTriggerEvent(m_generateGeoBroadcastMessage(f_getArea(c_area1))) ) {
+                if (not f_utTriggerEvent(m_generateGeoBroadcastMessage(f_getArea(c_area1))) ) {
                     log("*** " & testcasename() & ": INCONC: Trigger failed ***");
                     f_selfOrClientSyncAndVerdict(c_tbDone, e_timeout);
                 }
@@ -1906,15 +1906,15 @@ module ItsGeoNetworking_TpFunctions {
                 tc_ac.start;
                 alt {
                     [] a_receiveGeoBroadcast(
-                        mw_longPosVectorPosition(v_longPosVectorIut),
-                        v_expectedSequenceNumber) {
+                                             mw_longPosVectorPosition(v_longPosVectorIut),
+                                             v_expectedSequenceNumber) {
                         tc_ac.stop;
                         log("*** " & testcasename() & ": PASS: GBC packet received correctly ***");
                         f_selfOrClientSyncAndVerdict(c_tbDone, e_success);
                     }
                     [] a_receiveGeoBroadcast(
-                    mw_longPosVectorPosition(v_longPosVectorIut),
-                    v_expectedSequenceNumber) {
+                                             mw_longPosVectorPosition(v_longPosVectorIut),
+                                             ?) {
                         tc_ac.stop;
                         log("*** " & testcasename() & ": FAIL: GBC packet received with incorrect sequence number ***");
                         f_selfOrClientSyncAndVerdict(c_tbDone, e_error);
@@ -1959,16 +1959,18 @@ module ItsGeoNetworking_TpFunctions {
                 f_prNeighbour();
                 f_sleep(10.0);
                 // receive first packet
-                if ( not  f_utTriggerEvent(m_generateGeoBroadcastMessage(f_getArea(c_area1))) ) {
+                if (not f_utTriggerEvent(m_generateGeoBroadcastMessage(f_getArea(c_area1)))) {
                     log("*** " & testcasename() & ": INCONC: Trigger failed ***");
                     f_selfOrClientSyncAndVerdict(c_prDone, e_timeout);
                 }
                 tc_ac.start;
                 alt {
-                    
-                    [] geoNetworkingPort.receive(mw_geoNwInd(mw_geoNwPdu(mw_geoNwBroadcastPacket(
-                        mw_longPosVectorPosition(v_longPosVectorIut),
-                        ?
+                    [] geoNetworkingPort.receive(
+                                                 mw_geoNwInd(
+                                                             mw_geoNwPdu(
+                                                                         mw_geoNwBroadcastPacket(
+                                                                                                 mw_longPosVectorPosition(v_longPosVectorIut),
+                                                                                                 ?
                     )))) -> value v_geoNwInd {
                         tc_ac.stop;
                         log("*** " & testcasename() & ": Pre-conditions: First GUC packet received  ***");
@@ -1982,15 +1984,15 @@ module ItsGeoNetworking_TpFunctions {
                 f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                 
                 // Test Body
-                if ( not  f_utTriggerEvent(m_generateGeoBroadcastMessage(f_getArea(c_area1))) ) {
+                if (not f_utTriggerEvent(m_generateGeoBroadcastMessage(f_getArea(c_area1)))) {
                     log("*** " & testcasename() & ": INCONC: Trigger failed ***");
                     f_selfOrClientSyncAndVerdict(c_tbDone, e_timeout);
                 }
                 tc_ac.start;
                 alt {
                     [] a_receiveGeoBroadcast(
-                        mw_longPosVectorPosition(v_longPosVectorIut),
-                        v_expectedSequenceNumber) {
+                                             mw_longPosVectorPosition(v_longPosVectorIut),
+                                             v_expectedSequenceNumber) {
                         tc_ac.stop;
                         v_nbReceivedPackets := v_nbReceivedPackets + 1;
                         if(v_nbReceivedPackets >= vc_multipleMessagesCount) {
@@ -1999,7 +2001,7 @@ module ItsGeoNetworking_TpFunctions {
                         }
                         else {
                             v_expectedSequenceNumber := v_expectedSequenceNumber + 1;
-				            if ( not  f_utTriggerEvent(m_generateGeoBroadcastMessage(f_getArea(c_area1))) ) {
+				            if (not f_utTriggerEvent(m_generateGeoBroadcastMessage(f_getArea(c_area1)))) {
 				                log("*** " & testcasename() & ": INCONC: Trigger failed ***");
 				                f_selfOrClientSyncAndVerdict(c_tbDone, e_timeout);
 				            }
@@ -2008,8 +2010,8 @@ module ItsGeoNetworking_TpFunctions {
                         }
                     }
                     [] a_receiveGeoBroadcast(
-                        mw_longPosVectorPosition(v_longPosVectorIut),
-                        ?) {
+                                             mw_longPosVectorPosition(v_longPosVectorIut),
+                                             ?) {
                         tc_ac.stop;
                         log("*** " & testcasename() & ": FAIL: GBC packet received with incorrect sequence number ***");
                         f_selfOrClientSyncAndVerdict(c_tbDone, e_error);

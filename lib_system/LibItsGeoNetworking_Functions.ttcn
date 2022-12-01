@@ -248,23 +248,22 @@ module LibItsGeoNetworking_Functions {
       activate(a_cf02Down());
             
       //Initialze the IUT
+      log("f_cf02Up: start f_initialState for: ", p_mainUtComponent);
       if(p_mainUtComponent == c_compMTC) {
         // Initialise secured mode
         f_initialiseSecuredMode();
                 
         // MTC intializes IUT
-        log("f_cf02Up: start f_initialState for: ", p_mainUtComponent);
         f_initialState(p_scenario);
       }
       else {
         v_component := f_getComponent(p_mainUtComponent);
-        log("f_cf02Up: start f_initialState for: ", p_mainUtComponent);
         v_component.start(f_initialState(p_scenario));
         v_component.done;
       }
       
       // Positions & Areas
-            f_preparePositionsAndAreas(v_positionTable, v_areaTable);
+      f_preparePositionsAndAreas(v_positionTable, v_areaTable);
       
       // Initialize components
       for(i:=0; i < lengthof(vc_componentTable); i:=i+1) {

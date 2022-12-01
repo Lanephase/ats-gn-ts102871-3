@@ -9,6 +9,7 @@ modules :=  lib \
             lib_system \
             ../LibCommon \
             /titan-test-system-framework/ttcn/LibHelpers \
+            /titan-test-system-framework/ttcn/LibSecurity \
             ../LibIts  \
             ../AtsIPv6OverGeoNetworking/lib \
             ../AtsIPv6OverGeoNetworking/lib_system \
@@ -22,7 +23,9 @@ modules :=  lib \
             /titan-test-system-framework/ccsrc/loggers \
             /titan-test-system-framework/ccsrc/Protocols/ETH \
             /titan-test-system-framework/ccsrc/Protocols/Pcap \
+            /titan-test-system-framework/ccsrc/Protocols/Xml \
             /titan-test-system-framework/ccsrc/Helpers \
+            /titan-test-system-framework/ccsrc/security \
             /ccsrc/Externals \
             /ccsrc/geospacial \
             /ccsrc/Asn1c \
