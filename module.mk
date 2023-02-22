@@ -35,3 +35,7 @@ modules :=  lib \
             /ccsrc/Protocols/Security \
             ../modules/titan.TestPorts.Common_Components.Abstract_Socket \
 
+
+ifeq (,$(findstring LibItsCommon_ASN1_NamedNumbers.ttcn,$(all_sources)))
+   sources += /ttcn/AtsCAM/lib/asn1/cdd/ETSI_ITS_CDD.asn
+endif
