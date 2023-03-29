@@ -8,8 +8,9 @@ sources := \
 modules :=  lib \
             lib_system \
             ../LibCommon \
-            /titan-test-system-framework/ttcn/LibHelpers \
-            /titan-test-system-framework/ttcn/LibSecurity \
+            ../../titan-test-system-framework/ttcn/LibHelpers \
+            ../../titan-test-system-framework/ttcn/LibSecurity \
+            ../../titan-test-system-framework/ttcn/LibXsd \
             ../LibIts  \
             ../AtsIPv6OverGeoNetworking/lib \
             ../AtsIPv6OverGeoNetworking/lib_system \
