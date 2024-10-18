@@ -924,21 +924,21 @@ module LibItsGeoNetworking_TypesAndValues {
       variant "FIELDORDER(msb)"
       }
 
-    /**
-     * @desc Upper Tester results message of the GeoNetworking IUT
-     * @member utGnInitialize             -
-     * @member utGnTriggerResult          -
-     * @member utAutoInteropTriggerResult -
-     * @member utGnChangePositionResult     -
-     */
+   /**
+    * @desc Upper Tester results message of the GeoNetworking IUT
+    * @member utGnInitialize             -
+    * @member utGnTriggerResult          -
+    * @member utAutoInteropTriggerResult -
+    * @member utGnChangePositionResult     -
+    */
     type union UtGnResults {
       boolean utGnInitializeResult,
-        boolean utGnTriggerResult,
-        boolean utAutoInteropTriggerResult, // FIXME Remove UtAutoInteropTrigger from GN component, create an AutoInterop component
-        boolean utGnChangePositionResult
-      } with {
+      boolean utGnTriggerResult,
+      boolean utAutoInteropTriggerResult, // FIXME Remove UtAutoInteropTrigger from GN component, create an AutoInterop component
+      boolean utGnChangePositionResult
+    } with {
       variant ""
-      } // End of type UtGnResults
+    } // End of type UtGnResults
 	
         /**
          * @desc AutoInterop UpperTester trigger
@@ -973,10 +973,10 @@ module LibItsGeoNetworking_TypesAndValues {
      */
     type union UtGnTrigger {
       GenerateGeoUnicastMessage geoUnicast,
-        GenerateGeoBroadcastMessage geoBroadcast,
-        GenerateGeoAnycastMessage geoAnycast,
-        GenerateSHBMessage shb,
-        GenerateTSBMessage tsb
+      GenerateGeoBroadcastMessage geoBroadcast,
+      GenerateGeoAnycastMessage geoAnycast,
+      GenerateSHBMessage shb,
+      GenerateTSBMessage tsb
     } with {
       variant ""
     }

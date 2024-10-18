@@ -182,13 +182,11 @@ module LibItsGeoNetworking_Functions {
             
       //Initialze the IUT
       f_initialState(p_scenario);
-            
+
       // Positions & Areas
       f_preparePositionsAndAreas(v_positionTable, v_areaTable);
-            
       f_initialiseComponent(v_positionTable, v_areaTable, c_compNodeB);
-            
-        } // End of function f_cf01Up
+    } // End of function f_cf01Up
         
     function f_cf01Down() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
             
