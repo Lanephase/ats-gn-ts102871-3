@@ -48,8 +48,9 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
              *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/BAH/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.2 , 8.6.2 and Annex G
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/BAH/BV-01
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.2, 9.6.2 and Annex H 
+             *              ETSI TS 103 836-4-1 [5], clauses 9.6.2 and 10.3.2 and Annex H
               */
             testcase TC_GEONW_FDV_BAH_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
 
@@ -85,8 +86,9 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
              *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/BAH/BI-02
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.3
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/BAH/BI-02
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.3
              */
             testcase TC_GEONW_FDV_BAH_BI_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -125,9 +127,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/COH/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 8.7.2, 8.7.4, 8.8.6 and 9.3.6
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/COH/BV-01
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.7.2, 9.7.4, 9.8.6 and 10.3.6 
+             *              ETSI TS 103 836-4-1 [5], clauses 9.7.2 and 10.3.6
              */
             testcase TC_GEONW_FDV_COH_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -164,9 +167,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/COH/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 8.7.2, 8.7.4, 8.8.4, 9.3.4 and 9.3.10
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/COH/BV-02
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.7.2, 9.7.4, 9.8.4, 10.3.4 and 10.3.10 
+             *              ETSI TS 103 836-4-1 [5], clause 9.7.2, 10.3.4 and 10.3.10
              */
             testcase TC_GEONW_FDV_COH_BV_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -198,10 +202,11 @@ module ItsGeoNetworking_TestCases {
              *     }
              *  }
              * </pre>
-            *
-             * @version 0.0.11
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/COH/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 8.7.2, 8.8.2, 9.3.4 and Annex G
+             *
+             * @version 2.0.0
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/COH/BV-03
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.7.2, 9.8.5, 10.3.4 and Annex H
+             *              ETSI TS 103 836-4-1 [5], clauses 9.7.2, 10.3.4 and Annex H
              */
             testcase TC_GEONW_FDV_COH_BV_03() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -236,10 +241,11 @@ module ItsGeoNetworking_TestCases {
              *     }
              *  }
              * </pre>
-            *
-             * @version 0.0.11
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/COH/BO-04
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.5
+             *
+             * @version 2.0.0
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/COH/BO-04
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.5 
+             *              ETSI TS 103 836-4-1 [5], clause 10.5.2
              */
             testcase TC_GEONW_FDV_COH_BO_04() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -281,9 +287,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *    }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/BEA/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 8.7.2, 8.8.6 and 9.3.6
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/BEA/BV-01
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.7.2, 9.8.6 and 10.3.6 
+             *              ETSI TS 103 836-4-1 [5], clause 9.7.2, 9.8.6 and 10.3.6
              */
             testcase TC_GEONW_FDV_BEA_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
             
@@ -316,11 +323,12 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              *  NOTE: Correct Source GeoNetworking address value: itsGnLocalGnAddr MIB parameter value.
-            *
+             *
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/BEA/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 6.3 and 8.8.6.2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/BEA/BV-02
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 6.3 and 9.8.6.2
+             *              ETSI TS 103 836-4-1 [5], clauses 6.3 and 9.8.6.2
              */
             testcase TC_GEONW_FDV_BEA_BV_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -349,9 +357,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/BEA/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 8.5.2.2 and 8.8.6.2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/BEA/BV-03
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.5.2.2 and 9.8.6.2
+             *              ETSI TS 103 836-4-1 [5], clauses 9.5.2.2 and 9.8.6.2
              */
             testcase TC_GEONW_FDV_BEA_BV_03() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -380,15 +389,48 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/BEA/BV-04
-             * @reference   EN 302 636-4-1 [1], clauses 8.5.2.2 and 8.8.6.2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/BEA/BV-04
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.5.2.2 and 9.8.6.2 
+             *              ETSI TS 103 836-4-1 [5], clause 9.5.2.2 and 9.8.6.2
              */
             testcase TC_GEONW_FDV_BEA_BV_04() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
                 f_GEONW_FDV_BEA_BV_04();
                 
             } // End of testcase TC_GEONW_FDV_BEA_BV_04
+            
+            /**
+             * @desc    GeoNetworking address validity test for LTE C-V2X media dependent functionality
+             * <pre>
+             * Pics Selection: PICS_GN_BEACON_SRC and PICS_DCC_NET and PICS_RADIO_COMM == e_its_g5
+             * Config Id: CF01
+             * Initial conditions:
+             *  with {
+             *      the IUT being in the "initial state"
+             *  }
+             * Expected behaviour:
+             *  ensure that {
+             *      when {
+             *          the IUT generates a Beacon packet
+             *      }
+             *      then {
+             *          the IUT sends a GeoNetworking packet
+             *              containing MID field
+             *                  indicating the the 48-bit MAC address of the ITS-G5
+             *      }
+             *  }
+             * </pre>
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/BEA/BV-05
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.5.2.2 and 9.8.6.2 
+             *              ETSI TS 103 836-4-1 [5], clause 9.5.2.2 and 9.8.6.2
+             */
+            testcase TC_GEONW_FDV_BEA_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
+                
+                f_GEONW_FDV_BEA_BV_04(); // Covered by TP/GEONW/FDV/BEA/BV-04
+                
+            } // End of testcase TC_GEONW_FDV_BEA_BV_05
             
         } // End of group geoFdvBeacon
         
@@ -425,9 +467,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/GUC/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 8.7.2, 8.8.2.2 and 9.3.8
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/GUC/BV-01
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.7.2, 9.7.4, 9.8.2.2 and 10.3.8 
+             *              ETSI TS 103 836-4-1 [5], clauses 9.7.2, 9.7.4, 9.8.2.2 and 10.3.8
              */
             testcase TC_GEONW_FDV_GUC_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -466,9 +509,10 @@ module ItsGeoNetworking_TestCases {
              *       }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/GBC/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 8.7.2, 8.7.4, 8.8.5.2 and 9.3.11
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/GBC/BV-01
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.7.2, 9.7.4, 9.8.5.2 and 10.3.11 
+             *              ETSI TS 103 836-4-1 [5], clauses 9.7.2, 9.7.4, 9.8.5.2 and 10.3.11
              */
             testcase TC_GEONW_FDV_GBC_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -507,9 +551,10 @@ module ItsGeoNetworking_TestCases {
              *       }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/GAC/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 8.7.2, 8.7.4, 8.8.5.2 and 9.3.12
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/GAC/BV-01
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.7.2, 9.7.4, 9.8.5.2 and 10.3.12 
+             *              ETSI TS 103 836-4-1 [5], clauses 9.7.2, 9.7.4, 9.8.5.2 and 10.3.12
              */
             testcase TC_GEONW_FDV_GAC_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -552,15 +597,90 @@ module ItsGeoNetworking_TestCases {
              *       }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/SHB/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 8.7.2, 8.7.4, 9.3.4, 8.8.4.2 and 9.3.10
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/SHB/BV-01
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.7.2, 9.7.4, 10.3.4, 9.8.4.2 and 10.3.10 
+             *              ETSI TS 103 836-4-1 [5], clauses 9.7.2, 9.7.4, 10.3.4, 9.8.4.2 and 10.3.10
+
              */
             testcase TC_GEONW_FDV_SHB_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
                 f_GEONW_FDV_SHB_BV_01();
                 
             } // End of testcase TC_GEONW_FDV_SHB_BV_01
+            
+            /**
+             * @desc    SHB header validity for ITS G5 media dependent functionality
+             * <pre>
+             * Pics Selection: PICS_GN_SHB_SRC and PICS_RADIO_COMM == 0 (ITS-G5)
+             * Config Id: CF01
+             * Initial conditions:
+             *  with {
+             *      the IUT being in the "initial state" and
+             *      the IUT having received Beacon information from the ItsNodeB
+             *  }
+             * Expected behaviour:
+             *  ensure that {
+             *      when {
+             *          the IUT is requested to send a SHB packet
+             *      }
+             *      then {
+             *          the IUT sends a GeoNetworking packet
+             *              containing Extended Header
+             *                  containing DCC-MCO
+             *                      containing CBR_L_0_Hop
+             *                      and containing CBR_L_1_Hop
+             *                      and containing Transmit Power
+             *       }
+             *  }
+             * </pre>
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/SHB/BV-02
+             * @reference   ETSI TS 102 636-4-2 [2], clauses 5.3.3 and 5.3.4
+             *              ETSI TS 103 836-4-2 [6], clause 5.3, 5.4 and 7.2
+             */
+            testcase TC_GEONW_FDV_SHB_BV_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
+                
+                f_GEONW_FDV_SHB_BV_02();
+                
+            } // End of testcase TC_GEONW_FDV_SHB_BV_02
+            
+            /**
+             * @desc    SHB header validity for ITS G5 media dependent functionality
+             * <pre>
+             * Pics Selection: PICS_GN_SHB_SRC AND PICS_RADIO_COMM == 1 (LTE C-V2X) AND PICS_GN_LTE_TIME_SYNCH
+             * Config Id: CF01
+             * Initial conditions:
+             *  with {
+             *      the IUT being in the "initial state" and
+             *      the IUT having received Beacon information from the ItsNodeB
+             *  }
+             * Expected behaviour:
+             *  ensure that {
+             *      when {
+             *          the IUT is requested to send a SHB packet
+             *      }
+             *      then {
+             *          the IUT sends a GeoNetworking packet
+             *              containing Extended Header
+             *                  containing Timesynchronization
+             *                      containing Version
+             *                          indicating 1 (Time synchronization is supported)
+             *                      and containing Compact Time Confidence (CTC)
+             *                          indcating any_value
+             *       }
+             *  }
+             * </pre>
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/SHB/BV-03
+             * @reference   ETSI TS 102 636-4-2 [2], clauses 5.3.3 and 5.3.4 
+             *              ETSI TS 103 836-4-2 [6], clauses 5.3, 5.4 and 7.2
+             */
+            testcase TC_GEONW_FDV_SHB_BV_03() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
+                
+                f_GEONW_FDV_SHB_BV_03();
+                
+            } // End of testcase TC_GEONW_FDV_SHB_BV_03
             
         } // End of group geoFdvSingleHopBroadcast
         
@@ -595,9 +715,10 @@ module ItsGeoNetworking_TestCases {
              *       }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/FDV/TSB/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 8.7.2, 8.7.4, 8.8.3.2 and 9.3.9
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/FDV/TSB/BV-01
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 9.7.2, 9.7.4, 9.8.3.2 and 10.3.9 
+             *              ETSI TS 103 836-4-1 [5], clauses 9.7.2, 9.7.4, 9.8.3.2 and 10.3.9
              */
             testcase TC_GEONW_FDV_TSB_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -648,9 +769,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.10.3, 9.3.6.2 and 9.3.8.2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-01
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.10.3, 10.3.6.2 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.10.3, 10.3.6.2 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -699,9 +821,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.7.1.4, 9.3.7.1.2 and 9.3.8.2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-02
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.7.1.4, 10.3.7.1.2 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.7.1.4, 10.3.7.1.2 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -744,9 +867,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.9.3, 9.3.10.3, 9.3.7.3 and 9.3.8.2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-03
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_03_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -789,9 +913,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.9.3, 9.3.10.3, 9.3.7.3 and 9.3.8.2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-03
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_03_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -835,8 +960,9 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.9.3, 9.3.10.3, 9.3.7.3 and 9.3.8.2
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-03
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_03_03() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -880,8 +1006,9 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.9.3, 9.3.10.3, 9.3.7.3 and 9.3.8.2
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-03
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_03_04() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -925,8 +1052,9 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.9.3, 9.3.10.3, 9.3.7.3 and 9.3.8.2
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-03
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_03_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                     
@@ -970,8 +1098,9 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.9.3, 9.3.10.3, 9.3.7.3 and 9.3.8.2
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-03
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_03_06() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1015,8 +1144,9 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.9.3, 9.3.10.3, 9.3.7.3 and 9.3.8.2
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-03
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_03_07() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1060,8 +1190,9 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.9.3, 9.3.10.3, 9.3.7.3 and 9.3.8.2
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-03
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_03_08() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1093,9 +1224,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-04
-             * @reference   EN 302 636-4-1 [1], clauses 7.1.3, 9.3.8.2, 9.3.7.1.2 and Annex G
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-04
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.1.3, 10.3.8.2, 10.3.7.1.2 and Annex H 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.2.3, 10.3.8.2, 10.3.7.1.2 and Annex H
              */
             testcase TC_GEONW_PON_LOT_BV_04() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1120,7 +1252,7 @@ module ItsGeoNetworking_TestCases {
              *                  indicating a different position than the position of the last Beacon packet
              *  }
              *  MESSAGE: GUC packet
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -1141,9 +1273,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.11.3, 9.3.9.3, 9.3.7.3, 9.3.8.2 and Annex C2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-05-X
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2 and C.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_05_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1168,7 +1301,7 @@ module ItsGeoNetworking_TestCases {
              *                  indicating a different position than the position of the last Beacon packet
              *  }
              *  MESSAGE: GAC packet
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -1189,9 +1322,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.11.3, 9.3.9.3, 9.3.7.3, 9.3.8.2 and Annex C2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-05
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2 and C.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_05_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1216,7 +1350,7 @@ module ItsGeoNetworking_TestCases {
              *                  indicating a different position than the position of the last Beacon packet
              *  }
              *  MESSAGE: GBC packet
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -1237,9 +1371,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.11.3, 9.3.9.3, 9.3.7.3, 9.3.8.2 and Annex C2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-05
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2 and C.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_05_03() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1264,7 +1399,7 @@ module ItsGeoNetworking_TestCases {
              *                  indicating a different position than the position of the last Beacon packet
              *  }
              *  MESSAGE: TSB packet
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -1285,9 +1420,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.11.3, 9.3.9.3, 9.3.7.3, 9.3.8.2 and Annex C2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-05
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2 and C.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_05_04() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1312,7 +1448,7 @@ module ItsGeoNetworking_TestCases {
              *                  indicating a different position than the position of the last Beacon packet
              *  }
              *  MESSAGE: SHB packet
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -1333,9 +1469,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.11.3, 9.3.9.3, 9.3.7.3, 9.3.8.2 and Annex C2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-05
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2 and C.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_05_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1360,7 +1497,7 @@ module ItsGeoNetworking_TestCases {
              *                  indicating a different position than the position of the last Beacon packet
              *  }
              *  MESSAGE: LS Request packet
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -1381,9 +1518,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.11.3, 9.3.9.3, 9.3.7.3, 9.3.8.2 and Annex C2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-05
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2 and C.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_05_06() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1408,7 +1546,7 @@ module ItsGeoNetworking_TestCases {
              *                  indicating a different position than the position of the last Beacon packet
              *  }
              *  MESSAGE: LS Reply packet
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -1429,9 +1567,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOT/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.12.3, 9.3.11.3, 9.3.9.3, 9.3.7.3, 9.3.8.2 and Annex C2
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOT/BV-05
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2 and C.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.12.3, 10.3.11.3, 10.3.9.3, 10.3.10.3, 10.3.7.3, 10.3.8.2
              */
             testcase TC_GEONW_PON_LOT_BV_05_07() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1472,9 +1611,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LPV/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 7.2.3, 9.2.2.2, 9.3.6.1 and Annex G
+             *
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LPV/BV-01
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.2.3, 10.2.2.2, 10.3.6.1 and Annex H 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.3.3, 10.2.2.2, 10.3.6.1 and Annex H
              */
             testcase TC_GEONW_PON_LPV_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1515,7 +1655,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/SQN/BV-01
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/SQN/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 7.3.2, 9.3.8.2
              */
             testcase TC_GEONW_PON_SQN_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -1554,7 +1694,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/SQN/BV-02
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/SQN/BV-02
              * @reference   EN 302 636-4-1 [1], clauses 7.2.3, 9.3.8.2
              */
             testcase TC_GEONW_PON_SQN_BV_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -1599,7 +1739,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-01
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 9.3.8.2, 9.2.4, 6.3 and 9.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -1638,7 +1778,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-02
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-02
              * @reference   EN 302 636-4-1 [1], clauses 9.3.8.2, 9.2.4 and 9.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -1677,7 +1817,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-03
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-03
              * @reference   EN 302 636-4-1 [1], clauses 7.4.3, 9.3.7.1.4, 9.3.8.2, 9.2.4 and 9.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_03() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -1726,7 +1866,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-04
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-04
              * @reference   EN 302 636-4-1 [1], clauses 7.4.3, 9.3.8.2, 9.2.4 and 9.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_04() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -1761,7 +1901,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-05
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-05
              * @reference   EN 302 636-4-1 [1], clauses 7.4.3, 9.3.8.2, 9.2.4 and 9.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -1798,7 +1938,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-06
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-06
              * @reference   EN 302 636-4-1 [1], clauses 9.3.7.1.3, 9.3.7.1.2 and 9.3.8.2
              */
             testcase TC_GEONW_PON_LOS_TI_06() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -1834,7 +1974,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-07
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-07
              * @reference   EN 302 636-4-1 [1], clauses 9.3.7.1.2, 9.3.7.1.3 and 9.3.8.2
              */
             testcase TC_GEONW_PON_LOS_BV_07() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -1871,7 +2011,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-08
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-08
              * @reference   EN 302 636-4-1 [1], clauses 9.3.7.3 and 9.3.5
              */
             testcase TC_GEONW_PON_LOS_BV_08() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -1902,7 +2042,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BO-09
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BO-09
              * @reference   EN 302 636-4-1 [1], clauses 9.3.7.3 and 9.3.5
              */
             testcase TC_GEONW_PON_LOS_BO_09() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -1945,7 +2085,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see     ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-10
+             * @see     ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-10
              * @reference   EN 302 636-4-1 [1], clauses 9.3.7.2
              */
             testcase TC_GEONW_PON_LOS_BV_10() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -1982,7 +2122,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-11
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-11
              * @reference   EN 302 636-4-1 [1], clauses 9.3.7.2
              */
             testcase TC_GEONW_PON_LOS_BV_11() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2016,7 +2156,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-12
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-12
              * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.7.1.2 and 7.4.2
              */
             testcase TC_GEONW_PON_LOS_BV_12() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -2063,7 +2203,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-13
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-13
              * @reference   EN 302 636-4-1 [1], clauses 7.4.3, 9.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_13() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -2101,7 +2241,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-14
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-14
              * @reference   EN 302 636-4-1 [1], clauses 7.4.3
              */
             testcase TC_GEONW_PON_LOS_BV_14() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -2135,7 +2275,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-15
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-15
              * @reference   EN 302 636-4-1 [1], clauses 9.3.8.3, 9.3.7.1.2 and 7.4.2
              */
             testcase TC_GEONW_PON_LOS_BV_15() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -2171,7 +2311,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-16
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-16
              * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.7.1.2, 9.3.7.1.3 and 9.3.8.2
              */
             testcase TC_GEONW_PON_LOS_BV_16() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -2207,7 +2347,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/LOS/BV-17
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-17
              * @reference   EN 302 636-4-1 [1], clauses 9.3.8.3, 9.3.7.1.2, 9.3.7.1.3 and 9.3.8.2
              */
             testcase TC_GEONW_PON_LOS_BV_17() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -2249,7 +2389,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-01
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3, 9.3.4.2 and 9.3.8.3
              */
             testcase TC_GEONW_PON_FPB_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2297,7 +2437,7 @@ module ItsGeoNetworking_TestCases {
              *   }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-02
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-02
              * @reference   EN 302 636-4-1 [1], clauses 9.3.8.3, 7.5.3, 9.3.6.3
              */
             testcase TC_GEONW_PON_FPB_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2356,7 +2496,7 @@ module ItsGeoNetworking_TestCases {
              *   }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-03
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-03
              * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.8.3
              */
             testcase TC_GEONW_PON_FPB_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2394,7 +2534,7 @@ module ItsGeoNetworking_TestCases {
              *   }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-03
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-03
              * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.8.3
              */
             testcase TC_GEONW_PON_FPB_BV_04() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2427,7 +2567,7 @@ module ItsGeoNetworking_TestCases {
              *   }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-06
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-06
              * @reference   EN 302 636-4-1 [1], clauses 9.3.5, 7.5.3, 9.3.6.3 and 9.3.11.2
              */
             testcase TC_GEONW_PON_FPB_BV_06() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2482,7 +2622,7 @@ module ItsGeoNetworking_TestCases {
              *   }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-07
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-07
              * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.11.2
              */
             testcase TC_GEONW_PON_FPB_BV_07() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2524,7 +2664,7 @@ module ItsGeoNetworking_TestCases {
              *   }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-08
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-08
              * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.11.2
              */
             testcase TC_GEONW_PON_FPB_BV_08() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2563,7 +2703,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-09
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-09
              * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.8.2
              */
             testcase TC_GEONW_PON_FPB_BV_09() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2601,7 +2741,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-10
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-10
              * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.11.2
              */
             testcase TC_GEONW_PON_FPB_BV_10() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2637,7 +2777,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-11-X
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-11-X
              * @reference   EN 302 636-4-1 [1], Annex D2
              */
             testcase TC_GEONW_PON_FPB_BV_11_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2675,7 +2815,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-11-X
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-11-X
              * @reference   EN 302 636-4-1 [1], Annex D2
              */
             testcase TC_GEONW_PON_FPB_BV_11_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2713,7 +2853,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-11-X
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-11-X
              * @reference   EN 302 636-4-1 [1], Annex D2
              */
             testcase TC_GEONW_PON_FPB_BV_11_03() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2749,7 +2889,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-11-X
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-11-X
              * @reference   EN 302 636-4-1 [1], Annex D2
              */
             testcase TC_GEONW_PON_FPB_BV_11_04() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2785,7 +2925,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-11-X
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-11-X
              * @reference   EN 302 636-4-1 [1], Annex D2
              */
             testcase TC_GEONW_PON_FPB_BV_11_05() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2820,7 +2960,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-12-X
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-12-X
              * @reference   EN 302 636-4-1 [1], Annex D2
              */
             testcase TC_GEONW_PON_FPB_BV_12_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2857,7 +2997,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-12-X
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-12-X
              * @reference   EN 302 636-4-1 [1], Annex D2
              */
             testcase TC_GEONW_PON_FPB_BV_12_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2894,7 +3034,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-12-X
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-12-X
              * @reference   EN 302 636-4-1 [1], Annex D2
              */
             testcase TC_GEONW_PON_FPB_BV_12_03() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2929,7 +3069,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/FPB/BV-12-X
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-12-X
              * @reference   EN 302 636-4-1 [1], Annex D2
              */
             testcase TC_GEONW_PON_FPB_BV_12_04() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -2973,7 +3113,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GNA/BV-01
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GNA/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 9.2.1.2 and 9.3.6.2
              */
             testcase TC_GEONW_PON_GNA_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -3011,7 +3151,7 @@ module ItsGeoNetworking_TestCases {
              *   }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GNA/BV-02
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GNA/BV-02
              * @reference   EN 302 636-4-1 [1], clauses 9.2.1.4
              */
             testcase TC_GEONW_PON_GNA_BV_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -3048,7 +3188,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/BEA/TI-01
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/BEA/TI-01
              * @reference   EN 302 636-4-1 [1], clauses 9.3.6.2
              */
             testcase TC_GEONW_PON_BEA_TI_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -3081,7 +3221,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/BEA/TI-02
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/BEA/TI-02
              * @reference   EN 302 636-4-1 [1], clauses 9.2.3 and 9.3.10.2
              */
             testcase TC_GEONW_PON_BEA_TI_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -3141,7 +3281,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/ALL/BV-03
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/ALL/BV-03
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3
              */
                 testcase TC_GEONW_PON_GUC_ALL_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3176,7 +3316,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/ALL/BO-04
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/ALL/BO-04
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3
              */
                 testcase TC_GEONW_PON_GUC_ALL_BO_04() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3206,7 +3346,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/ALL/BV-05
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/ALL/BV-05
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.4
              */
                 testcase TC_GEONW_PON_GUC_ALL_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -3238,7 +3378,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/ALL/BV-06
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/ALL/BV-06
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.4
              */
                 testcase TC_GEONW_PON_GUC_ALL_BV_06() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -3278,7 +3418,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/ALL/BO-08
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/ALL/BO-08
              * @reference   EN 302 636-4-1 [1], clause 10.3.9.3
              */
                 testcase TC_GEONW_PON_GUC_ALL_BO_08() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3319,7 +3459,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see     ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/GRD/BV-01
+             * @see     ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/GRD/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.2, Annex E.2
              */
                 testcase TC_GEONW_PON_GUC_GRD_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -3357,7 +3497,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/GRD/BV-02
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/GRD/BV-02
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.2
              */
                 testcase TC_GEONW_PON_GUC_GRD_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3397,7 +3537,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/GRD/BO-07
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/GRD/BO-07
              * @reference   EN 302 636-4-1 [1], clause 10.3.9.3, Annex E.2
              */
                 testcase TC_GEONW_PON_GUC_GRD_BO_07() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3437,7 +3577,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/CBF/BV-01
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.2, 10.3.8.3, Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3480,7 +3620,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/CBF/BV-02
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-02
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3525,7 +3665,7 @@ module ItsGeoNetworking_TestCases {
                 *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/CBF/BV-07
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-07
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_07() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3564,7 +3704,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/CBF/BV-20
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-20
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_20() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3604,7 +3744,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/CBF/BV-21
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-21
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_21() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3646,7 +3786,7 @@ module ItsGeoNetworking_TestCases {
                 *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GUC/CBF/BV-22
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-22
              * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_22() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3705,7 +3845,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/ALL/BV-03
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/ALL/BV-03
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_ALL_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3743,7 +3883,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/ALL/BV-04
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/ALL/BV-04
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_ALL_BV_04() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3777,7 +3917,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/ALL/BV-06
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/ALL/BV-06
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_ALL_BV_06() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -3811,7 +3951,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/ALL/BO-09
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/ALL/BO-09
                 * @reference   EN 302 636-4-1 [1], Annex B.3
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_ALL_BO_09() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3849,7 +3989,7 @@ module ItsGeoNetworking_TestCases {
                     *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/ALL/BO-10
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/ALL/BO-10
                 * @reference   EN 302 636-4-1 [1], Annex D
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_ALL_BO_10() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3891,7 +4031,7 @@ module ItsGeoNetworking_TestCases {
                     *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/GRD/BV-01
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/GRD/BV-01
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.2, Annex E.2
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_GRD_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3931,7 +4071,7 @@ module ItsGeoNetworking_TestCases {
                     *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/GRD/BV-02
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/GRD/BV-02
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex E.2
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_GRD_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -3981,7 +4121,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/GRD/BO-07
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/GRD/BO-07
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_GRD_BO_07() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4019,7 +4159,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-01
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-01
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.2, Annex E.3
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4061,7 +4201,7 @@ module ItsGeoNetworking_TestCases {
                 *  
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-02
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-02
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex E.3
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4105,7 +4245,7 @@ module ItsGeoNetworking_TestCases {
                 *  
                 * </pre>
                     *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-07
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-07
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex E.3
                      */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_07() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4144,7 +4284,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-20
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-20
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex E.3
              */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_20() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4183,7 +4323,7 @@ module ItsGeoNetworking_TestCases {
                     *
                 * </pre>
                     *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-21
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-21
                 * @reference   EN 302 636-4-1 [1], Annex E.3
                      */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_21() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4226,7 +4366,7 @@ module ItsGeoNetworking_TestCases {
                     *
                 * </pre>
                     *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-22
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-22
                 * @reference   EN 302 636-4-1 [1], Annex E.3
                      */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_22() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4270,7 +4410,7 @@ module ItsGeoNetworking_TestCases {
                 *  }
                 * </pre>
                     *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ALL/BV-01
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ALL/BV-01
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.2
                      */
                     testcase TC_GEONW_PON_GBC_AREA_ALL_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4317,7 +4457,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ALL/BV-03
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ALL/BV-03
                 * @reference   EN 302 636-4-1 [1], clauses 9.3.11.3
              */
                     testcase TC_GEONW_PON_GBC_AREA_ALL_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4355,7 +4495,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ALL/BV-04
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ALL/BV-04
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
              */
                     testcase TC_GEONW_PON_GBC_AREA_ALL_BV_04() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4389,7 +4529,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ALL/BV-05
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ALL/BV-05
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
              */
                     testcase TC_GEONW_PON_GBC_AREA_ALL_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -4437,7 +4577,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ALL/BO-08
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ALL/BO-08
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
              */
                     testcase TC_GEONW_PON_GBC_AREA_ALL_BO_08() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4477,7 +4617,7 @@ module ItsGeoNetworking_TestCases {
                 *  }
                 * </pre>
                     *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/SMP/BV-02
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/SMP/BV-02
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex E.2
                      */
                     testcase TC_GEONW_PON_GBC_AREA_SMP_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4527,7 +4667,7 @@ module ItsGeoNetworking_TestCases {
                 *  }
                 * </pre>
                     *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/SMP/BO-07
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/SMP/BO-07
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex A.2
                      */
                     testcase TC_GEONW_PON_GBC_AREA_SMP_BO_07() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4571,7 +4711,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/CBF/BV-02
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/CBF/BV-02
                 * @reference   EN 302 636-4-1 [1], Annex E.3
              */
                     testcase TC_GEONW_PON_GBC_AREA_CBF_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4609,7 +4749,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/CBF/BV-07
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/CBF/BV-07
                 * @reference   EN 302 636-4-1 [1], Annex E.3
              */
                     testcase TC_GEONW_PON_GBC_AREA_CBF_BV_07() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4649,7 +4789,7 @@ module ItsGeoNetworking_TestCases {
                     *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/CBF/BV-21
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/CBF/BV-21
                 * @reference   EN 302 636-4-1 [1], Annex E.3
              */
                     testcase TC_GEONW_PON_GBC_AREA_CBF_BV_21() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4694,7 +4834,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/CBF/BV-22
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/CBF/BV-22
                 * @reference   EN 302 636-4-1 [1], Annex E.3
              */
                     testcase TC_GEONW_PON_GBC_AREA_CBF_BV_22() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4740,7 +4880,7 @@ module ItsGeoNetworking_TestCases {
                     *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ADV/BV-21
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-21
                 * @reference   EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_21() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4781,7 +4921,7 @@ module ItsGeoNetworking_TestCases {
                     *
                 * </pre>
                     *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ADV/BV-23
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-23
                 * @reference   EN 302 636-4-1 [1], Annex F.4
                      */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_23() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4822,7 +4962,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ADV/BV-24
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-24
                 * @reference   EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_24() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4866,7 +5006,7 @@ module ItsGeoNetworking_TestCases {
                 *  Note: In this configuration IUT is outside sectorial area of ItsNodeB to the angle FSR
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ADV/BV-25
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-25
                 * @reference   EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_25() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4910,7 +5050,7 @@ module ItsGeoNetworking_TestCases {
                 * Note: In this configuration IUT is outside sectorial area of ItsNodeB because of dist_R > dist_F
                 * </pre>
                     *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ADV/BV-26
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-26
                 * @reference   EN 302 636-4-1 [1], Annex F.4
                      */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_26() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4949,7 +5089,7 @@ module ItsGeoNetworking_TestCases {
                     *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ADV/BV-27
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-27
                 * @reference   EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_27() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -4988,7 +5128,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ADV/BV-28
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-28
                 * @reference   EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_28() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5028,7 +5168,7 @@ module ItsGeoNetworking_TestCases {
                     *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GBC/AREA/ADV/BV-29
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-29
                 * @reference   EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_29() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5069,7 +5209,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/TSB/BV-01
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 10.3.9.2
              */
             testcase TC_GEONW_PON_TSB_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5103,7 +5243,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/TSB/BV-02
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BV-02
              * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5147,7 +5287,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/TSB/BV-03
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BV-03
              * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5179,7 +5319,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/TSB/BO-04
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BO-04
              * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BO_04() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5209,7 +5349,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see     ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/TSB/BV-05
+             * @see     ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BV-05
              * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -5255,7 +5395,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/TSB/BO-07
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BO-07
              * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BO_07() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5300,7 +5440,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/TSB/BO-08
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BO-08
              * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BO_08() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5337,7 +5477,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/SHB/BV-01
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/SHB/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 10.3.10.2
              */
             testcase TC_GEONW_PON_SHB_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5367,7 +5507,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/SHB/BV-05
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/SHB/BV-05
              * @reference   EN 302 636-4-1 [1], clauses 10.3.10.3
              */
             testcase TC_GEONW_PON_SHB_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -5425,7 +5565,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/ALL/BV-03
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/ALL/BV-03
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.6.3 and 10.3.12.3
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_ALL_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5463,7 +5603,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/ALL/BO-04
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/ALL/BO-04
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_ALL_BO_04() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5496,7 +5636,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/BV-06
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/BV-06
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_ALL_BV_06() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -5530,7 +5670,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/ALL/BO-09
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/ALL/BO-09
                 * @reference   EN 302 636-4-1 [1], Annex B.3
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_ALL_BO_09() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5567,7 +5707,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/ALL/BV-10
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/ALL/BV-10
                 * @reference   EN 302 636-4-1 [1], Annex D
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_ALL_BV_10() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5610,7 +5750,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/GRD/BV-02
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/GRD/BV-02
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.12.2, Annex E.2
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_GRD_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5648,7 +5788,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/GRD/BV-02
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/GRD/BV-02
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3, Annex E.2
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_GRD_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5697,7 +5837,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/GRD/BO-07
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/GRD/BO-07
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_GRD_BO_07() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5736,7 +5876,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-01
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-01
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.12.2
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5778,7 +5918,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-02
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-02
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.12.2, Annex E3
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5822,7 +5962,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-07
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-07
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3, Annex E3
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_07() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5862,7 +6002,7 @@ module ItsGeoNetworking_TestCases {
                 *  
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-20
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-20
                 * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3, Annex E3
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_20() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5901,7 +6041,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-21
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-21
                 * @reference   EN 302 636-4-1 [1], Annex E3
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_21() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5944,7 +6084,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-                * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-22
+                * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-22
                 * @reference   EN 302 636-4-1 [1], Annex E3
              */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_22() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -5986,7 +6126,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see     ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/AREA/ALL/BV-01
+             * @see     ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/AREA/ALL/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 10.3.12.2
              */
                 testcase TC_GEONW_PON_GAC_AREA_ALL_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -6021,7 +6161,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/AREA/ALL/BV-02
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/AREA/ALL/BV-02
              * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
              */
                 testcase TC_GEONW_PON_GAC_AREA_ALL_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -6054,7 +6194,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/AREA/ALL/BV-05
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/AREA/ALL/BV-05
              * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
              */
                 testcase TC_GEONW_PON_GAC_AREA_ALL_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -6101,7 +6241,7 @@ module ItsGeoNetworking_TestCases {
              *  }
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/PON/GAC/AREA/ALL/BO-08
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/AREA/ALL/BO-08
              * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
              */
                 testcase TC_GEONW_PON_GAC_AREA_ALL_BO_08() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -6156,7 +6296,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/CAP/LOS/BV-01
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/CAP/LOS/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 7.4.3
              */
             testcase TC_GEONW_CAP_LOS_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
@@ -6204,7 +6344,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/CAP/FPB/BV-01
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/CAP/FPB/BV-01
              * @reference   EN 302 636-4-1 [1], clauses 7.5.3
              */
             testcase TC_GEONW_CAP_FPB_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
@@ -6250,7 +6390,7 @@ module ItsGeoNetworking_TestCases {
             *
              * </pre>
             *
-             * @see         ETSI TS 102 871-2 v1.5.1 TP/GEONW/CAP/FPB/BV-02
+             * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/CAP/FPB/BV-02
              * @reference   EN 302 636-4-1 [1], clauses 7.5.3
              */
             testcase TC_GEONW_CAP_FPB_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {

@@ -2766,7 +2766,8 @@ module LibItsGeoNetworking_Functions {
                 
       // Build signed EtsiTs103097Data
     v_gnNonSecuredPacket := valueof(m_geoNwShbPacket(
-                                                     f_getPosition(c_compNodeC) // FIXME To be verified YANN
+                                                     f_getPosition(c_compNodeC), // FIXME FSCOM To be verified
+                                                     m_mccMco
                                                      ));
       // Add CAM payload
     v_gnNonSecuredPacket.payload := valueof(p_payload);
