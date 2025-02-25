@@ -1654,9 +1654,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/SQN/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 7.3.2, 9.3.8.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.3.2 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.4.2 and 10.3.8.2
              */
             testcase TC_GEONW_PON_SQN_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1693,9 +1694,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/SQN/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 7.2.3, 9.3.8.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.3.2 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.4.2 and 10.3.8.2
              */
             testcase TC_GEONW_PON_SQN_BV_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1738,9 +1740,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.2, 9.2.4, 6.3 and 9.3.7.1.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.2, 10.2.4, 6.3 and 10.3.7.1.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.2, 10.2.4, 6.3 and 10.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1775,11 +1778,12 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              *  NOTE: at least not before the LS_REQUEST retransmission timer expires
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.2, 9.2.4 and 9.3.7.1.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.2, 10.2.4 and 10.3.7.1.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.2, 10.2.4 and 10.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1814,11 +1818,12 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              *  NOTE: Waiting Time == time difference between LS_REQUEST sending and LS_REPLY reception.
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 7.4.3, 9.3.7.1.4, 9.3.8.2, 9.2.4 and 9.3.7.1.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.4.3, 10.3.7.1.4, 10.3.7.1.2,9.3.8.2 and 10.2.4 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.5.3, 10.3.7.1.4, 10.3.7.1.2,9.3.8.2 and 10.2.4
              */
             testcase TC_GEONW_PON_LOS_BV_03() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1865,9 +1870,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-04
-             * @reference   EN 302 636-4-1 [1], clauses 7.4.3, 9.3.8.2, 9.2.4 and 9.3.7.1.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.4.3, 10.2.4, 10.3.7.1.2 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.5.3, 10.2.4, 10.3.7.1.2 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOS_BV_04() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1900,9 +1906,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 7.4.3, 9.3.8.2, 9.2.4 and 9.3.7.1.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.4.3, 10.2.4, 10.3.7.1.2 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.5.3, 10.2.4, 10.3.7.1.2 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOS_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1937,9 +1944,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-06
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.7.1.3, 9.3.7.1.2 and 9.3.8.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.7.1.2, 10.3.7.1.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.7.1.2, 10.3.7.1.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOS_TI_06() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -1973,9 +1981,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-07
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.7.1.2, 9.3.7.1.3 and 9.3.8.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.7.1.2, 10.3.7.1.3, 10.3.8.2 and Aannex H 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.7.1.2, 10.3.7.1.3, 10.3.8.2 and Annex H
              */
             testcase TC_GEONW_PON_LOS_BV_07() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -2009,10 +2018,11 @@ module ItsGeoNetworking_TestCases {
              *                          indicating same position as the SOPV value of the received LS_REQUEST
              *      }
              *  }
-             * </pre>
-            *
+             * </pre> 
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-08
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.7.3 and 9.3.5
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.7.3 and 10.3.5 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.7.3 and 10.3.5
              */
             testcase TC_GEONW_PON_LOS_BV_08() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -2041,9 +2051,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BO-09
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.7.3 and 9.3.5
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.7.3 and 10.3.5 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.7.3 and 10.3.5
              */
             testcase TC_GEONW_PON_LOS_BO_09() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2084,9 +2095,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see     ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-10
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.7.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.7.2 and 10.3.8.3 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.7.2 and 10.3.8.3
              */
             testcase TC_GEONW_PON_LOS_BV_10() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2121,9 +2133,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-11
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.7.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.7.2 and 10.3.8.3 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.7.2 and 10.3.8.3
              */
             testcase TC_GEONW_PON_LOS_BV_11() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2155,9 +2168,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-12
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.7.1.2 and 7.4.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.7.1.2 and 8.4.3 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.5.3, 10.3.8.4, 10.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_12() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -2202,9 +2216,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-13
-             * @reference   EN 302 636-4-1 [1], clauses 7.4.3, 9.3.7.1.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.4.3 and 10.3.7.1.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.5.3 and 10.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_13() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
 				
@@ -2238,11 +2253,12 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              *  NOTE: Stored GUC packets have been discarded upon LS failure
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-14
-             * @reference   EN 302 636-4-1 [1], clauses 7.4.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 8.4.3 
+             *              ETSI TS 103 836-4-1 [5], clause 8.5.3
              */
             testcase TC_GEONW_PON_LOS_BV_14() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
 
@@ -2274,9 +2290,10 @@ module ItsGeoNetworking_TestCases {
              *  	}
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-15
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.3, 9.3.7.1.2 and 7.4.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.3, 10.3.7.1.2 and 8.4.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.5.2, 10.3.8.3 and 10.3.7.1.2
              */
             testcase TC_GEONW_PON_LOS_BV_15() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -2310,9 +2327,10 @@ module ItsGeoNetworking_TestCases {
              *  	}
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-16
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.4, 9.3.7.1.2, 9.3.7.1.3 and 9.3.8.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4, 10.3.7.1.2, 10.3.7.1.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.4, 10.3.7.1.2, 10.3.7.1.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOS_BV_16() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -2346,9 +2364,10 @@ module ItsGeoNetworking_TestCases {
              *  	}
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/LOS/BV-17
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.3, 9.3.7.1.2, 9.3.7.1.3 and 9.3.8.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.3, 10.3.7.1.2, 10.3.7.1.3 and 10.3.8.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.3, 10.3.7.1.2, 10.3.7.1.3 and 10.3.8.2
              */
             testcase TC_GEONW_PON_LOS_BV_17() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -2386,11 +2405,12 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              *  NOTE: Location Table Entry is created by sending any GeoNetworking packet, originated by ItsNodeA, from ItsNodeC to IUT
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3, 9.3.4.2 and 9.3.8.3
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.5.3, 10.3.6.3, 10.3.8.2 and 10.3.8.3 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.6.3, 10.3.6.3, 10.3.8.2 and 10.3.8.3
              */
             testcase TC_GEONW_PON_FPB_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2436,9 +2456,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *   }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.8.3, 7.5.3, 9.3.6.3
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.3, 8.5.3 and 10.3.6.3 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.3, 8.5.3 and 10.3.6.3
              */
             testcase TC_GEONW_PON_FPB_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2495,9 +2516,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *   }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.8.3
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.5.3, 10.3.6.3 and 10.3.8.3 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.6.3, 10.3.6.3 and 10.3.8.3
              */
             testcase TC_GEONW_PON_FPB_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2533,9 +2555,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *   }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.8.3
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.5.3, 10.3.6.3 and 10.3.8.3 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.6.3, 10.3.6.3 and 10.3.8.3
              */
             testcase TC_GEONW_PON_FPB_BV_04() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2566,9 +2589,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *   }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-06
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.5, 7.5.3, 9.3.6.3 and 9.3.11.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.5, 8.5.3, 10.3.6.3 and 10.3.11.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.5, 8.5.3, 10.3.6.3 and 10.3.11.2
              */
             testcase TC_GEONW_PON_FPB_BV_06() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2621,9 +2645,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *   }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-07
-             * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.11.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.5.3, 10.3.6.3 and 10.3.11.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.6.3, 10.3.6.3 and 10.3.11.2
              */
             testcase TC_GEONW_PON_FPB_BV_07() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2663,9 +2688,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *   }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-08
-             * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.11.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.5.3, 10.3.6.3 and 10.3.11.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.6.3, 10.3.6.3 and 10.3.11.2
              */
             testcase TC_GEONW_PON_FPB_BV_08() runs on ItsMtc system ItsGeoNetworkingSystem {
                  
@@ -2700,11 +2726,12 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              *  NOTE: WaitingTime == time difference between Upper layer packet generation and the neighbour Beacon reception
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-09
-             * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.8.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.5.3, 10.3.6.3 and 10.3.11.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.6.3, 10.3.6.3 and 10.3.11.2
              */
             testcase TC_GEONW_PON_FPB_BV_09() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2738,11 +2765,12 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              *  NOTE: WaitingTime == time difference between Upper layer packet generation and the neighbour Beacon reception
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-10
-             * @reference   EN 302 636-4-1 [1], clauses 7.5.3, 9.3.6.3 and 9.3.11.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 8.5.3, 10.3.6.3 and 10.3.11.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 8.6.3, 10.3.6.3 and 10.3.11.2
              */
             testcase TC_GEONW_PON_FPB_BV_10() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2761,9 +2789,9 @@ module ItsGeoNetworking_TestCases {
              *      the IUT not having received any Beacon information from ItsNodeB and
              *      the IUT having a Location Table Entry for ItsNodeA (see note)
              *  }
-            *
+             *
              *  MESSAGE : GUC packet addressed to ItsNodeA
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -2774,11 +2802,12 @@ module ItsGeoNetworking_TestCases {
              *          the IUT broadcast the MESSAGE immediately
              *      }
              *  }
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-11-X
-             * @reference   EN 302 636-4-1 [1], Annex D2
+             * @reference   ETSI EN 302 636-4-1 [1], Annex D.2 
+             *              ETSI TS 103 836-4-1 [5], Annex D.2
              */
             testcase TC_GEONW_PON_FPB_BV_11_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2812,11 +2841,12 @@ module ItsGeoNetworking_TestCases {
              *          the IUT broadcast the MESSAGE immediately
              *      }
              *  }
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-11-X
-             * @reference   EN 302 636-4-1 [1], Annex D2
+             * @reference   ETSI EN 302 636-4-1 [1], Annex D.2 
+             *              ETSI TS 103 836-4-1 [5], Annex D.2
              */
             testcase TC_GEONW_PON_FPB_BV_11_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2835,11 +2865,11 @@ module ItsGeoNetworking_TestCases {
              *      the IUT not having received any Beacon information from ItsNodeB and
              *      the IUT having a Location Table Entry for ItsNodeA (see note)
              *  }
-            *
+             *
              *  MESSAGE : GBC packet
              *                containing DestinationArea
              *                    indicating AREA2
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -2850,11 +2880,12 @@ module ItsGeoNetworking_TestCases {
              *          the IUT broadcast the MESSAGE immediately
              *      }
              *  }
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-11-X
-             * @reference   EN 302 636-4-1 [1], Annex D2
+             * @reference   ETSI EN 302 636-4-1 [1], Annex D.2 
+             *              ETSI TS 103 836-4-1 [5], Annex D.2
              */
             testcase TC_GEONW_PON_FPB_BV_11_03() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2873,9 +2904,9 @@ module ItsGeoNetworking_TestCases {
              *      the IUT not having received any Beacon information from ItsNodeB and
              *      the IUT having a Location Table Entry for ItsNodeA (see note)
              *  }
-            *
+             *
              *  MESSAGE : TSB packet
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -2886,11 +2917,12 @@ module ItsGeoNetworking_TestCases {
              *          the IUT broadcast the MESSAGE immediately
              *      }
              *  }
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-11-X
-             * @reference   EN 302 636-4-1 [1], Annex D2
+             * @reference   ETSI EN 302 636-4-1 [1], Annex D.2 
+             *              ETSI TS 103 836-4-1 [5], Annex D.2
              */
             testcase TC_GEONW_PON_FPB_BV_11_04() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2909,9 +2941,9 @@ module ItsGeoNetworking_TestCases {
              *      the IUT not having received any Beacon information from ItsNodeB and
              *      the IUT having a Location Table Entry for ItsNodeA (see note)
              *  }
-            *
+             *
              *  MESSAGE : SHB packet
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -2922,11 +2954,12 @@ module ItsGeoNetworking_TestCases {
              *          the IUT broadcast the MESSAGE immediately
              *      }
              *  }
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-11-X
-             * @reference   EN 302 636-4-1 [1], Annex D2
+             * @reference   ETSI EN 302 636-4-1 [1], Annex D.2 
+             *              ETSI TS 103 836-4-1 [5], Annex D.2
              */
             testcase TC_GEONW_PON_FPB_BV_11_05() runs on ItsMtc system ItsGeoNetworkingSystem {
                     
@@ -2944,9 +2977,9 @@ module ItsGeoNetworking_TestCases {
              *      the IUT being in the "initial state" and
              *      the IUT not having received any Beacon information from ItsNodeB
              *  }
-            *
+             *
              *  MESSAGE : GUC packet addressed to ItsNodeA
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -2957,11 +2990,12 @@ module ItsGeoNetworking_TestCases {
              *          the IUT broadcast the MESSAGE immediately
              *      }
              *  }
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-12-X
-             * @reference   EN 302 636-4-1 [1], Annex D2
+             * @reference   ETSI EN 302 636-4-1 [1], Annex D.2 
+             *              ETSI TS 103 836-4-1 [5], Annex D.2
              */
             testcase TC_GEONW_PON_FPB_BV_12_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -2979,11 +3013,11 @@ module ItsGeoNetworking_TestCases {
              *      the IUT being in the "initial state" and
              *      the IUT not having received any Beacon information from ItsNodeB
              *  }
-            *
+             *
              *  MESSAGE : GAC packet
              *                containing DestinationArea
              *                    indicating AREA2
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -2994,11 +3028,12 @@ module ItsGeoNetworking_TestCases {
              *          the IUT broadcast the MESSAGE immediately
              *      }
              *  }
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-12-X
-             * @reference   EN 302 636-4-1 [1], Annex D2
+             * @reference   ETSI EN 302 636-4-1 [1], Annex D.2 
+             *              ETSI TS 103 836-4-1 [5], Annex D.2
              */
             testcase TC_GEONW_PON_FPB_BV_12_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3016,11 +3051,11 @@ module ItsGeoNetworking_TestCases {
              *      the IUT being in the "initial state" and
              *      the IUT not having received any Beacon information from ItsNodeB
              *  }
-            *
+             *
              *  MESSAGE : GBC packet
              *                containing DestinationArea
              *                    indicating AREA2
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -3031,11 +3066,12 @@ module ItsGeoNetworking_TestCases {
              *          the IUT broadcast the MESSAGE immediately
              *      }
              *  }
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-12-X
-             * @reference   EN 302 636-4-1 [1], Annex D2
+             * @reference   ETSI EN 302 636-4-1 [1], Annex D.2 
+             *              ETSI TS 103 836-4-1 [5], Annex D.2
              */
             testcase TC_GEONW_PON_FPB_BV_12_03() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3053,9 +3089,9 @@ module ItsGeoNetworking_TestCases {
              *      the IUT being in the "initial state" and
              *      the IUT not having received any Beacon information from ItsNodeB
              *  }
-            *
+             *
              *  MESSAGE : TSB packet
-            *
+             *
              * Expected behaviour:
              *  ensure that {
              *      when {
@@ -3066,11 +3102,12 @@ module ItsGeoNetworking_TestCases {
              *          the IUT broadcast the MESSAGE immediately
              *      }
              *  }
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/FPB/BV-12-X
-             * @reference   EN 302 636-4-1 [1], Annex D2
+             * @reference   ETSI EN 302 636-4-1 [1], Annex D.2 
+             *              ETSI TS 103 836-4-1 [5], Annex D.2
              */
             testcase TC_GEONW_PON_FPB_BV_12_04() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3112,9 +3149,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GNA/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 9.2.1.2 and 9.3.6.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.2.1.2 and 10.3.6.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.2.1.2 and 10.3.6.2
              */
             testcase TC_GEONW_PON_GNA_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -3150,9 +3188,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *   }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GNA/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 9.2.1.4
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.2.1.5 
+             *              ETSI TS 103 836-4-1 [5], clause 10.2.1.5
              */
             testcase TC_GEONW_PON_GNA_BV_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -3187,9 +3226,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/BEA/TI-01
-             * @reference   EN 302 636-4-1 [1], clauses 9.3.6.2
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.6.2 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.6.2
              */
             testcase TC_GEONW_PON_BEA_TI_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -3220,9 +3260,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/BEA/TI-02
-             * @reference   EN 302 636-4-1 [1], clauses 9.2.3 and 9.3.10.2
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.2.3 and 10.3.10.2 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.2.3 and 10.3.10.2
              */
             testcase TC_GEONW_PON_BEA_TI_02() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
