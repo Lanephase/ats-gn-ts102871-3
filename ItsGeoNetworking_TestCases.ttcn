@@ -3321,9 +3321,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/ALL/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.8.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.8.3
              */
                 testcase TC_GEONW_PON_GUC_ALL_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3356,9 +3357,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/ALL/BO-04
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.8.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.8.3
              */
                 testcase TC_GEONW_PON_GUC_ALL_BO_04() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3386,9 +3388,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/ALL/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.4
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.8.4
              */
                 testcase TC_GEONW_PON_GUC_ALL_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -3418,9 +3421,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/ALL/BV-06
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.4
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.4
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.8.4
              */
                 testcase TC_GEONW_PON_GUC_ALL_BV_06() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -3458,9 +3462,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/ALL/BO-08
-             * @reference   EN 302 636-4-1 [1], clause 10.3.9.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.9.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.9.3
              */
                 testcase TC_GEONW_PON_GUC_ALL_BO_08() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3499,9 +3504,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see     ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/GRD/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.2, Annex E.2
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.8.2 and Annex E.2 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.8.2 and Annex E.2
              */
                 testcase TC_GEONW_PON_GUC_GRD_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -3537,9 +3543,10 @@ module ItsGeoNetworking_TestCases {
              *  	}
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/GRD/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.2
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.9.3 and Annex E.2 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.9.2 and Annex E.2
              */
                 testcase TC_GEONW_PON_GUC_GRD_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3579,7 +3586,8 @@ module ItsGeoNetworking_TestCases {
              * </pre>
             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/GRD/BO-07
-             * @reference   EN 302 636-4-1 [1], clause 10.3.9.3, Annex E.2
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.9.3 and Annex E.2 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.9.2 and Annex E.2
              */
                 testcase TC_GEONW_PON_GUC_GRD_BO_07() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3617,9 +3625,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.2, 10.3.8.3, Annex E.3
+             * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.8.2, 10.3.6.3 and Annex E.3 
+             *              ETSI TS 103 836-4-1 [5], clauses 10.3.8.2, 10.3.6.3 and Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3658,11 +3667,12 @@ module ItsGeoNetworking_TestCases {
              *  NOTE: The CBF delay timer value is calculated from the itsGnDefaultMaxCommunicationRange,
              *        itsGnCbfMinTime, and itsGnCbfMaxTime MIB attributes, and the distance value
              *        between IUT and ItsNodeC
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.8.3 and Annex E.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.8.3 and Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3703,11 +3713,12 @@ module ItsGeoNetworking_TestCases {
              *  NOTE:    the CBF delay timer value is calculated from the itsGnDefaultMaxCommunicationRange,
              *           itsGnCbfMinTime, and itsGnCbfMaxTime MIB attributes, and the
              *           distance value between IUT and ItsNodeC
-                *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-07
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.8.3 and Annex E.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.8.3 and Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_07() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3744,9 +3755,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-20
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.8.3 and Annex E.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.8.3 and Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_20() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3782,11 +3794,12 @@ module ItsGeoNetworking_TestCases {
              *              upon expiry of CBF_MAX
              *      }
              *  }
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-21
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.8.3 and Annex E.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.8.3 and Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_21() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3824,11 +3837,12 @@ module ItsGeoNetworking_TestCases {
              *              upon expiry of CBF_MAX
              *      }
              *  }
-                *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GUC/CBF/BV-22
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.8.3, Annex E.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.8.3 and Annex E.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.8.3 and Annex E.3
              */
                 testcase TC_GEONW_PON_GUC_CBF_BV_22() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -3847,154 +3861,158 @@ module ItsGeoNetworking_TestCases {
                 
                 group gbcNonAreaAllForwardingAlgorithm {
                 
-            /**
+               /**
                 * @desc   Check that the protocol header fields (RHL) are correctly updated during a GBC forwarding step
-             * <pre>
-             * Pics Selection:  PICS_GN_GBC_FWD
+                * <pre>
+                * Pics Selection:  PICS_GN_GBC_FWD
                 * Config Id: CF03
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB
                 *      the IUT having received Beacon information from ItsNodeC
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GBC packet from ItsNodeC
-             *              containing TrafficClass.SCF set to 1
-             *              containing Basic Header
-             *                  containing RHL field
-             *                      indicating value HL1 higher than 1
-             *              containing Common Header
-             *                  containing MHL field
-             *                      indicating value MHL1
-             *              containing DestinationArea
-                *                  indicating AREA2
-             *      }
-             *      then {
-                *          the IUT retransmits the GBC packet
-             *              containing Basic Header
-             *                  containing RHL field
-             *                      indicating value (HL1 -1)
-             *              containing Common Header
-             *                  containing MHL field
-             *                      indicating value MHL1
+                *              containing TrafficClass.SCF set to 1
+                *              containing Basic Header
+                *                  containing RHL field
+                *                      indicating value HL1 higher than 1
+                *              containing Common Header
+                *                  containing MHL field
+                *                      indicating value MHL1
                 *              containing DestinationArea
                 *                  indicating AREA2
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *      then {
+                *          the IUT retransmits the GBC packet
+                *              containing Basic Header
+                *                  containing RHL field
+                *                      indicating value (HL1 -1)
+                *              containing Common Header
+                *                  containing MHL field
+                *                      indicating value MHL1
+                *              containing DestinationArea
+                *                  indicating AREA2
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/ALL/BV-03
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_ALL_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_ALL_BV_03();
                     
                     } // End of testcase TC_GEONW_PON_GBC_NONAREA_ALL_BV_03
                 
-            /**
+               /**
                 * @desc   Check that the RHL restriction is correctly handled at a GBC forwarding step
-             * <pre>
-             * Pics Selection: PICS_GN_GBC_FWD
+                * <pre>
+                * Pics Selection: PICS_GN_GBC_FWD
                 * Config Id: CF03
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB
                 *      the IUT having received Beacon information from ItsNodeC
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GBC packet from ItsNodeC
-             *              containing TrafficClass.SCF set to 1
-             *              containing Basic Header
-             *                  containing RHL field
-             *                      indicating 1
-             *              containing GBC Extended Header
-             *                  containing DestinationArea
+                *              containing TrafficClass.SCF set to 1
+                *              containing Basic Header
+                *                  containing RHL field
+                *                      indicating 1
+                *              containing GBC Extended Header
+                *                  containing DestinationArea
                 *                      indicating AREA2
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT does not retransmit the GBC packet
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/ALL/BV-04
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_ALL_BV_04() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_ALL_BV_04();
                     
                     } // End of testcase TC_GEONW_PON_GBC_NONAREA_ALL_BV_04
                 
-            /**
+               /**
                 * @desc    Check that a received GBC packet is not passed over the Gn SAP if it is received for the
                 *          first time outside the  GBC destination area
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_FWD
-             * Config Id: CF01
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
-             *          the IUT receives a GBC packet
-             *              containing TrafficClass.SCF set to 1
-             *              containing DestinationArea
+                * Config Id: CF01
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
+                *          the IUT receives a GBC packet
+                *              containing TrafficClass.SCF set to 1
+                *              containing DestinationArea
                 *                  indicating AREA2
-             *      }
-             *      then {
-             *          the IUT does not pass the received GBC packet to any Upper Layer protocol
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *      then {
+                *          the IUT does not pass the received GBC packet to any Upper Layer protocol
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/ALL/BV-06
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_ALL_BV_06() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_ALL_BV_06();
                     
                     } // End of testcase TC_GEONW_PON_GBC_NONAREA_ALL_BV_06
                 
-            /**
+               /**
                 * @desc    Check that a received GBC packet is discarded when indicating a too big GeoArea
-             * <pre>
-             * Pics Selection: PICS_GN_GBC_FWD
+                * <pre>
+                * Pics Selection: PICS_GN_GBC_FWD
                 * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB
                 *      the IUT having received Beacon information from ItsNodeD
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GBC packet from ItsNodeC
-             *              containing TrafficClass.SCF set to 1
-             *              containing DestinationArea
+                *              containing TrafficClass.SCF set to 1
+                *              containing DestinationArea
                 *                  indicating a geoArea bigger than itsGnMaxGeoAreaSize
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT does not retransmit the received GBC packet
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/ALL/BO-09
-                * @reference   EN 302 636-4-1 [1], Annex B.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex B.3 
+                *              ETSI TS 103 836-4-1 [5], Annex B.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_ALL_BO_09() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_ALL_BO_09();
@@ -4013,26 +4031,27 @@ module ItsGeoNetworking_TestCases {
                 *      the IUT having received Beacon information from ItsNodeB and
                 *      the IUT having received Beacon information from ItsNodeC and
                 *      the IUT having received Beacon information from ItsNodeD
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives the a GBC packet from ItsNodeD
-             *              containing TrafficClass.SCF set to 1
+                *              containing TrafficClass.SCF set to 1
                 *              containing GBC Extended Header
-             *              containing DestinationArea
+                *              containing DestinationArea
                 *                      indicating AREA2
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT discards the received GBC packet
-             *      }
-             *  }
-                    *
-             * </pre>
-            *
+                *      }
+                *  }
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/ALL/BO-10
-                * @reference   EN 302 636-4-1 [1], Annex D
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex D 
+                *              ETSI TS 103 836-4-1 [5], Annex D
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_ALL_BO_10() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_ALL_BO_10();
@@ -4043,96 +4062,98 @@ module ItsGeoNetworking_TestCases {
                 
                 group gbcNonAreaGreedyForwarding {
                 
-            /**
+               /**
                 * @desc    Check that a GBC request over upper Gn SAP triggers line forwarding if the IUT is outside the Destination Area
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_SRC AND (PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'GREEDY'
                 *                                       OR PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'UNSPECIFIED')
                 * Config Id: CF02
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeD and
-             *      the IUT having received Beacon information from ItsNodeB
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *      the IUT having received Beacon information from ItsNodeB
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT is requested to send a GBC packet
-             *              containing TrafficClass.SCF set to 1
-             *              containing DestinationArea
+                *              containing TrafficClass.SCF set to 1
+                *              containing DestinationArea
                 *                  indicating AREA2
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT selects ItsNodeB as the next hop and
                 *          the IUT sends the GBC packet (see note)
-             *      }
-             *  }
+                *      }
+                *  }
                 *  NOTE: Next hop ITS Station being identified by the MAC layer address of ItsNodeB
-                    *
-             * </pre>
-            *
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/GRD/BV-01
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.2, Annex E.2
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.2 and Annex E.2 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.2 and Annex E.2
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_GRD_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_GRD_BV_01();
                     
                     } // End of testcase TC_GEONW_PON_GBC_NONAREA_GRD_BV_01
                 
-            /**
+               /**
                 * @desc    Check that a received GBC packet is triggering line forwarding if received out of its
                 *          destination area for the first time from a known ITS-Station
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_FWD AND (PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'GREEDY'
                 *                                       OR PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'UNSPECIFIED')
-             * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB and
+                * Config Id: CF04
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB and
                 *      the IUT having received Beacon information from ItsNodeD and
                 *      the IUT having received Beacon information from ItsNodeC
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GBC packet generated by ItsNodeC
-             *              containing TrafficClass.SCF set to 1
-             *              containing DestinationArea
-             *                  indicating AREA2
-             *      }
-             *      then {
+                *              containing TrafficClass.SCF set to 1
+                *              containing DestinationArea
+                *                  indicating AREA2
+                *      }
+                *      then {
                 *          the IUT selects ItsNodeB as the next hop and
                 *          the IUT forwards the GBC packet (see note)
-             *      }
-             *  }
+                *      }
+                *  }
                 *  NOTE: Next hop ITS Station being identified by the MAC layer address of ItsNodeB
-                    *
-             * </pre>
-            *
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/GRD/BV-02
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex E.2
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 and Annex E.2 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3 and Annex E.2
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_GRD_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_GRD_BV_02();
                     
                     } // End of testcase TC_GEONW_PON_GBC_NONAREA_GRD_BV_02                    
                 
-            /**
+               /**
                 * @desc    Check that a received GBC packet is not triggering line forwarding if received out of its
                 *          destination area twice or more
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_FWD AND (PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'GREEDY'
                 *                                       OR PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'UNSPECIFIED')
-             * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB and
-             *      the IUT having received Beacon information from ItsNodeD
+                * Config Id: CF04
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB and
+                *      the IUT having received Beacon information from ItsNodeD
                 *      the IUT having received a GBC packet from ItsNodeC
                 *          containing TrafficClass.SCF set to 1
                 *          containing Basic Header
@@ -4144,10 +4165,10 @@ module ItsGeoNetworking_TestCases {
                 *              containing DestinationArea
                 *                  indicating AREA2
                 *      the IUT having forwarded the received GBC packet
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives the same GBC packet from ItsNodeD
                 *              containing Basic Header
                 *                  containing RHL field
@@ -4155,16 +4176,17 @@ module ItsGeoNetworking_TestCases {
                 *              containing GBC Extended Header
                 *                  containing SN field
                 *                      indicating value SN1
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT does not forward the received GBC packet
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/GRD/BO-07
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_GRD_BO_07() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_GRD_BO_07();
@@ -4175,105 +4197,107 @@ module ItsGeoNetworking_TestCases {
         
                 group gbcNonAreaContentionBasedForwarding {
             
-            /**
+               /**
                 * @desc    Check that a GBC request over upper Gn SAP triggers the broadcasting of a GBC packet if the IUT is outside the Destination Area
-             * <pre>
+                * <pre>
                 * Pics Selection:  PICS_GN_GBC_SRC AND PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'CBF'
-             * Config Id: CF02
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Config Id: CF02
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeD and
                 *      the IUT having received Beacon information from ItsNodeB
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                *      when {
+                * Expected behaviour:
+                *  ensure that {
                 *          the IUT is requested to send a GBC packet
                 *              containing TrafficClass.SCF set to 1
                 *              containing DestinationArea
                 *                  indicating AREA2
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT broadcasts immediately the GBC packet
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-01
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.2, Annex E.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.2 and Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.2 and Annex E.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_CBF_BV_01();
                     
                     } // End of testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_01
                 
-            /**
+               /**
                 * @desc    Check that a received GBC packet is forwarded at the correct time according to the contention 
                 *          based forwarding rules
-             * <pre>
+                * <pre>
                 * Pics Selection:  PICS_GN_GBC_FWD AND PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF03
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeB and
                 *      the IUT having received Beacon information from ItsNodeC and
                 *      the distance between IUT and ItsNodeA being
                 *          less than itsGnDefaultMaxCommunicationRange MIB attribute
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GBC packet addressed to ItsNodeA from ItsNodeC
                 *              containing TrafficClass.SCF set to 1
-             *              containing Basic Header
-             *                  containing RHL field
+                *              containing Basic Header
+                *                  containing RHL field
                 *                      indicating value greater than 1
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT re-broadcasts the received GBC packet
                 *              upon expiry of calculated CBF delay (see note)
-             *      }
-             *  }
+                *      }
+                *  }
                 *  NOTE: The CBF delay timer value is calculated from the itsGnDefaultMaxCommunicationRange, 
                 *        itsGnGeoCbfMinTime, and itsGnGeoCbfMaxTime MIB attributes, and the distance value between IUT and ItsNodeC.
                 *  
-             * </pre>
-            *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-02
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex E.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 and Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3 and Annex E.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
 				
                         f_GEONW_PON_GBC_NONAREA_CBF_BV_02();
 				
                     } // End of testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_02                    
                                     
-            /**
+               /**
                 * @desc    Check that GBC packet forwarding correctly avoids packet duplication according to the 
                 *          contention based forwarding rules
-             * <pre>
+                * <pre>
                 * Pics Selection:  PICS_GN_GBC_FWD AND PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF03
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB and
                 *      the IUT having received Beacon information from ItsNodeC and
                 *      the distance between IUT and ItsNodeA being 
                 *          less than the itsGnDefaultMaxCommunicationRange MIB attribute and
                 *      the IUT having received a GBC packet addressed to ItsNodeA from ItsNodeC
                 *          containing TrafficClass.SCF set to 1
-             *          containing Basic Header
-             *              containing RHL field
+                *          containing Basic Header
+                *              containing RHL field
                 *                  indicating value greater than 1 and 
                 *      the IUT having started a CBF timer for this packet (see note)
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives the same GBC packet from ItsNodeB
                 *              before expiration of the CBF timer
                 *      }
@@ -4285,17 +4309,18 @@ module ItsGeoNetworking_TestCases {
                 *        itsGnGeoCbfMinTime, and itsGnGeoCbfMaxTime MIB attributes, and the distance value between IUT and ItsNodeC.
                 *  
                 * </pre>
-                    *
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-07
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex E.3
-                     */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 and Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3 and Annex E.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_07() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_CBF_BV_07();
                     
                     } // End of testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_07 
 
-                    /**
+               /**
                 * @desc    Check that a received GBC packet forwarding is correctly handling the minimum delay value
                 *          according to the contention based forwarding rules
                 * <pre>
@@ -4314,27 +4339,28 @@ module ItsGeoNetworking_TestCases {
                 *      when {
                 *          the IUT receives a GBC packet addressed to ItsNodeA from ItsNodeC
                 *              containing TrafficClass.SCF set to 1
-             *              containing Basic Header
-             *                  containing RHL field
+                *              containing Basic Header
+                *                  containing RHL field
                 *                      indicating value greater than 1
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT re-broadcasts the received GBC packet
                 *              upon expiry of itsGnGeoCbfMinTime delay
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-20
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex E.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 and Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3 and Annex E.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_20() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_NONAREA_CBF_BV_20();
                     
                     } // End of testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_20 
                 
-            /**
+               /**
                 * @desc    Check that a received GBC packet is forwarded at the correct time according to the contention 
                 *          based forwarding rules if received for the first time when IUT is outside of the destination area 
                 *          from an unknown sender
@@ -4361,19 +4387,20 @@ module ItsGeoNetworking_TestCases {
                 *              upon expiry of CBF_MAX
                 *      }
                 *  }
-                    *
+                *
                 * </pre>
-                    *
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-21
-                * @reference   EN 302 636-4-1 [1], Annex E.3
-                     */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], Annex E.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_21() runs on ItsMtc system ItsGeoNetworkingSystem {
                         
                         f_GEONW_PON_GBC_NONAREA_CBF_BV_21();
                             
                     } // End of testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_21
                         
-                    /**
+               /**
                 * @desc    Check that a received GBC packet is forwarded at the correct time according to the contention 
                 *          based forwarding rules if received for the first time when IUT is outside of the destination area 
                 *          from a known sender having an uncertain position (PAI = 0)
@@ -4404,12 +4431,13 @@ module ItsGeoNetworking_TestCases {
                 *              upon expiry of CBF_MAX
                 *      }
                 *  }
-                    *
+                *
                 * </pre>
-                    *
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/NONAREA/CBF/BV-22
-                * @reference   EN 302 636-4-1 [1], Annex E.3
-                     */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], Annex E.3
+                */
                     testcase TC_GEONW_PON_GBC_NONAREA_CBF_BV_22() runs on ItsMtc system ItsGeoNetworkingSystem {
                         
                         f_GEONW_PON_GBC_NONAREA_CBF_BV_22();
@@ -4424,7 +4452,7 @@ module ItsGeoNetworking_TestCases {
                 
                 group gbcAreaAllForwardingAlgorithm {
                     
-                    /**
+               /**
                 * @desc    Check that a GBC request over upper Gn SAP triggers broadcasting of a GBC packet if the IUT is within the Destination Area
                 * <pre>
                 * Pics Selection: PICS_GN_GBC_SRC
@@ -4450,177 +4478,182 @@ module ItsGeoNetworking_TestCases {
                 *      }
                 *  }
                 * </pre>
-                    *
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ALL/BV-01
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.2
-                     */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.2 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.2
+                */
                     testcase TC_GEONW_PON_GBC_AREA_ALL_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
     
                         f_GEONW_PON_GBC_AREA_ALL_BV_01();
         
                     } // End of testcase TC_GEONW_PON_GBC_AREA_ALL_BV_01
 
-                    /**
+               /**
                 * @desc    Check that the protocol header fields (RHL) are correctly updated during a GBC re-
-             *          broadcasting step
-             * <pre>
+                *          broadcasting step
+                * <pre>
                 * Pics Selection:  PICS_GN_GBC_FWD
-             * Config Id: CF02
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeD and
-             *      the IUT having received Beacon information from ItsNodeB
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                * Config Id: CF02
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeD and
+                *      the IUT having received Beacon information from ItsNodeB
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GBC packet
                 *              containing TrafficClass.SCF set to 1
-             *              containing Basic Header
-             *                  containing RHL field
+                *              containing Basic Header
+                *                  containing RHL field
                 *                      indicating value HL1 higher than 1
-             *              containing Common Header
-             *                  containing MHL field
-             *                      indicating value MHL1
+                *              containing Common Header
+                *                  containing MHL field
+                *                      indicating value MHL1
                 *              containing DestinationArea
                 *                      indicating AREA1
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT retransmits the GBC packet
-             *              containing Basic Header
-             *                  containing RHL field
-             *                      indicating value (HL1 -1)
-             *              containing Common Header
-             *                  containing MHL field
-             *                      indicating value MHL1
-             *      }
-             *  }
-             * </pre>
-            *
+                *              containing Basic Header
+                *                  containing RHL field
+                *                      indicating value (HL1 -1)
+                *              containing Common Header
+                *                  containing MHL field
+                *                      indicating value MHL1
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ALL/BV-03
-                * @reference   EN 302 636-4-1 [1], clauses 9.3.11.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3
+                */
                     testcase TC_GEONW_PON_GBC_AREA_ALL_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_AREA_ALL_BV_03();
                     
                     } // End of testcase TC_GEONW_PON_GBC_AREA_ALL_BV_03
                 
-            /**
+               /**
                 * @desc    Check that the RHL restriction is correctly handled at a GBC re-broadcasting step
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_FWD
-             * Config Id: CF02
-             * Initial conditions:
-             *  with {
+                * Config Id: CF02
+                * Initial conditions:
+                *  with {
                 *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeD and
                 *      the IUT having received Beacon information from ItsNodeB
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GBC packet
                 *              containing TrafficClass.SCF set to 1
-             *              containing Basic Header
-             *                  containing RHL field
-             *                      indicating 1
+                *              containing Basic Header
+                *                  containing RHL field
+                *                      indicating 1
                 *              containing GBC Extended Header
                 *                  containing DestinationArea
                 *                      indicating AREA1
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT does not retransmit the GBC packet
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ALL/BV-04
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3
+                */
                     testcase TC_GEONW_PON_GBC_AREA_ALL_BV_04() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_AREA_ALL_BV_04();
                     
                     } // End of testcase TC_GEONW_PON_GB_AREA_ALLC_BV_04
                 
-            /**
+               /**
                 * @desc    Check that a received GBC packet is passed over the Gn SAP to the correct upper
                 *          protocol if it is received for the first time within the GBC destination area
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_DST
-             * Config Id: CF01
-             * Initial conditions:
-             *  with {
+                * Config Id: CF01
+                * Initial conditions:
+                *  with {
                 *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeB
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *    when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *    when {
                 *          the IUT receives a GBC packet
                 *              containing TrafficClass.SCF set to 1
                 *              containing DestinationArea
                 *                  indicating AREA1
-             *    }
-             *    then {
+                *    }
+                *    then {
                 *          the IUT passes the received GBC packet to the correct Upper Layer protocol
-             *    }
-             *  }
-             * </pre>
-            *
+                *    }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ALL/BV-05
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3
+                */
                     testcase TC_GEONW_PON_GBC_AREA_ALL_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_AREA_ALL_BV_05();
                 
                     } // End of testcase TC_GEONW_PON_GBC_AREA_ALL_BV_05
             
-            /**
+               /**
                 * @desc    Check that a received GBC packet is not passed over the Gn SAP if it is received for the
                 *          second or more time
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_DST
-             * Config Id: CF02
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Config Id: CF02
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeD and
                 *      the IUT having received Beacon information from ItsNodeB and
                 *      the IUT having received a GBC packet from ItsNodeB
                 *          containing TrafficClass.SCF set to 1
-             *          containing Basic Header
-             *              containing RHL field
+                *          containing Basic Header
+                *              containing RHL field
                 *                  indicating HL1
                 *          containing GBC Extended Header
-             *              containing SN field
+                *              containing SN field
                 *                  indicating value SN1
                 *              containing DestinationArea
                 *                  indicating AREA1 and
                 *      the IUT having passed the received GBC packet to the correct Upper Layer protocol
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives the same GBC packet from ItsNodeD
-             *              containing Basic Header
-             *                  containing RHL field
+                *              containing Basic Header
+                *                  containing RHL field
                 *                      indicating value lower than HL1
-             *                  containing SN field
-             *                      indicating value SN1
-             *      }
-             *      then {
+                *                  containing SN field
+                *                      indicating value SN1
+                *      }
+                *      then {
                 *          the IUT does not pass the received GBC packet to any Upper Layer protocol
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ALL/BO-08
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3
+                */
                     testcase TC_GEONW_PON_GBC_AREA_ALL_BO_08() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_AREA_ALL_BO_08();
@@ -4631,7 +4664,7 @@ module ItsGeoNetworking_TestCases {
         
                 group gbcAreaSimpleForwarding {
             
-            /**
+               /**
                 * @desc    Check that a received GBC packet is triggering re-broadcasting if received for the first
                 *          time within its destination area
                 * <pre>
@@ -4657,17 +4690,18 @@ module ItsGeoNetworking_TestCases {
                 *      }
                 *  }
                 * </pre>
-                    *
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/SMP/BV-02
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex E.2
-                     */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 and Annex E.2 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3 and Annex E.2
+                */
                     testcase TC_GEONW_PON_GBC_AREA_SMP_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_AREA_SMP_BV_02();
                     
                     } // End of testcase TC_GEONW_PON_GBC_AREA_SMP_BV_02
                 
-                    /**
+               /**
                 * @desc    Check that a received GBC packet is not triggering re-broadcasting if received for
                 *          the second or more time (duplicate packet detection)
                 * <pre>
@@ -4707,10 +4741,11 @@ module ItsGeoNetworking_TestCases {
                 *      }
                 *  }
                 * </pre>
-                    *
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/SMP/BO-07
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.11.3, Annex A.2
-                     */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.11.3 and Annex E.2 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.11.3 and Annex E.2
+                */
                     testcase TC_GEONW_PON_GBC_AREA_SMP_BO_07() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_AREA_SMP_BO_07();
@@ -4721,53 +4756,54 @@ module ItsGeoNetworking_TestCases {
                 
                 group gbcAreaContentionBasedForwarding {
 
-                    /**
+               /**
                 * @desc    Check that a received GBC packet is triggering contention if received for the first time from a known sender
                 *          when inside of the destination area
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeB and
-             *      the IUT having received Beacon information from ItsNodeD and
+                *      the IUT having received Beacon information from ItsNodeD and
                 *      the IUT having received Beacon information from ItsNodeC
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives the a GBC packet from ItsNodeC
                 *              containing TrafficClass.SCF set to 1
                 *              containing GBC Extended Header
                 *                  containing DestinationArea
                 *                      indicating AREA1
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT saves the GBC packet into the CBF buffer and
                 *          the IUT starts the contention timer and
                 *          the IUT re-broadcasts the received GBC packet
                 *              upon expiry of the contention timer
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/CBF/BV-02
-                * @reference   EN 302 636-4-1 [1], Annex E.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], Annex E.3
+                */
                     testcase TC_GEONW_PON_GBC_AREA_CBF_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_AREA_CBF_BV_02();
                     
                     } // End of testcase TC_GEONW_PON_GBC_AREA_CBF_BV_02     
                 
-            /**
+               /**
                 * @desc    Check that a received GBC packet is discarded if received twice or more
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF04
-             * Initial conditions:
-             *  with {
+                * Initial conditions:
+                *  with {
                 *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeB and
                 *      the IUT having received Beacon information from ItsNodeD
@@ -4777,62 +4813,64 @@ module ItsGeoNetworking_TestCases {
                 *              containing DestinationArea
                 *                  indicating AREA1
                 *      the IUT having saved the packet into CBF buffer
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives the same GBC packet from ItsNodeD
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT removes the GBC packet from the CBF buffer
                 *          the IUT discards the new received GBC packet
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/CBF/BV-07
-                * @reference   EN 302 636-4-1 [1], Annex E.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], Annex E.3
+                */
                     testcase TC_GEONW_PON_GBC_AREA_CBF_BV_07() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_AREA_CBF_BV_07();
                 
                     } // End of testcase TC_GEONW_PON_GBC_AREA_CBF_BV_07
             
-            /**
+               /**
                 * @desc    Check that a received GBC packet is triggering contention if received for the first time
                 *          when IUT is inside of the destination area from an unknown sender
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeB and
                 *      the IUT not having received any message from ItsNodeD
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives the a GBC packet generated by ItsNodeC from ItsNodeD
-             *              containing TrafficClass.SCF set to 1
+                *              containing TrafficClass.SCF set to 1
                 *              containing GBC Extended Header
-             *              containing DestinationArea
-             *                  indicating AREA1
-             *      }
-             *      then {
+                *              containing DestinationArea
+                *                  indicating AREA1
+                *      }
+                *      then {
                 *          the IUT saves the GBC packet into the CBF buffer and
                 *          the IUT starts the contention timer set to CBF_MAX and
                 *          the IUT broadcasts the received GeoBroedcast packet
                 *              upon expiry of the contention timer
-             *      }
-             *  }
-                    *
-             * </pre>
-            *
+                *      }
+                *  }
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/CBF/BV-21
-                * @reference   EN 302 636-4-1 [1], Annex E.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], Annex E.3
+                */
                     testcase TC_GEONW_PON_GBC_AREA_CBF_BV_21() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_AREA_CBF_BV_21();
@@ -4840,44 +4878,45 @@ module ItsGeoNetworking_TestCases {
                     } // End of testcase TC_GEONW_PON_GBC_AREA_CBF_BV_21
                     
                 
-            /**
+               /**
                 * @desc    Check that a received GBC packet is triggering contention if received for the first time
                 *          when IUT is inside of the destination area from an unknown sender
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeB and
                 *      the IUT having received Beacon information from ItsNodeD
                 *        containing Beacon ExtendedHeader
                 *            containing SOPV field
                 *                containing PAI
                 *                    set to '0'
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives the a GBC packet generated by ItsNodeC from ItsNodeD
-             *              containing TrafficClass.SCF set to 1
+                *              containing TrafficClass.SCF set to 1
                 *              containing GBC Extended Header
-             *              containing DestinationArea
+                *              containing DestinationArea
                 *                      indicating AREA1
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT saves the GBC packet into the CBF buffer and
                 *          the IUT starts the contention timer set to CBF_MAX and
                 *          the IUT re-broadcasts the received GeoBroedcast packet
                 *              upon expiry of the contention timer
-             *      }
-             *  }
-            *
-             * </pre>
-            *
+                *      }
+                *  }
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/CBF/BV-22
-                * @reference   EN 302 636-4-1 [1], Annex E.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], Annex E.3
+                */
                     testcase TC_GEONW_PON_GBC_AREA_CBF_BV_22() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GBC_AREA_CBF_BV_22();
@@ -4893,7 +4932,7 @@ module ItsGeoNetworking_TestCases {
                 *          contention if received for the first time from an unknown sender when IUT is inside the
                 *          destination area
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF05
              * Initial conditions:
              *  with {
@@ -4922,7 +4961,7 @@ module ItsGeoNetworking_TestCases {
              * </pre>
             *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-21
-                * @reference   EN 302 636-4-1 [1], Annex F.4
+                * @reference   ETSI EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_21() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -4934,7 +4973,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet is discarded if received more than MAX_COUNTER
                 *          times when IUT is inside of the destination area
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF06
              * Initial conditions:
              *  with {
@@ -4963,7 +5002,7 @@ module ItsGeoNetworking_TestCases {
                 * </pre>
                     *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-23
-                * @reference   EN 302 636-4-1 [1], Annex F.4
+                * @reference   ETSI EN 302 636-4-1 [1], Annex F.4
                      */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_23() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -4975,7 +5014,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet is discarded if received more than 1 times when IUT
                 *          is inside of the destination area and inside the sectorial area of the GBC packet Sender
                 * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF05
                 * Initial conditions:
                 *  with {
@@ -5004,7 +5043,7 @@ module ItsGeoNetworking_TestCases {
              * </pre>
             *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-24
-                * @reference   EN 302 636-4-1 [1], Annex F.4
+                * @reference   ETSI EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_24() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5016,7 +5055,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet is triggering contention if received more than 1 times when the IUT
                 *          is inside of the destination area and outside the sectorial area of the GBC packet Sender (Angle_FSR > Angle_TH)
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF06
              * Initial conditions:
              *  with {
@@ -5048,7 +5087,7 @@ module ItsGeoNetworking_TestCases {
              * </pre>
             *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-25
-                * @reference   EN 302 636-4-1 [1], Annex F.4
+                * @reference   ETSI EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_25() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5060,7 +5099,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet is triggering contention if received more than 1 times when IUT
                 *          is inside the destination area and outside the sectorial area of the GBC packet Sender (Dist_R > Dist_F)
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF07
                 * Initial conditions:
                 *  with {
@@ -5092,7 +5131,7 @@ module ItsGeoNetworking_TestCases {
                 * </pre>
                     *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-26
-                * @reference   EN 302 636-4-1 [1], Annex F.4
+                * @reference   ETSI EN 302 636-4-1 [1], Annex F.4
                      */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_26() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5104,7 +5143,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet with Unicast MAC destination is triggering line
                 *          forwarding if received for the first time when IUT is inside the destination area
                 * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF05
              * Initial conditions:
              *  with {
@@ -5131,7 +5170,7 @@ module ItsGeoNetworking_TestCases {
              * </pre>
             *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-27
-                * @reference   EN 302 636-4-1 [1], Annex F.4
+                * @reference   ETSI EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_27() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5143,7 +5182,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet with Unicast MAC destination is triggering
                 *           rebroadcast if received for the first time when IUT is inside the destination area.
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF05
              * Initial conditions:
              *  with {
@@ -5170,7 +5209,7 @@ module ItsGeoNetworking_TestCases {
              * </pre>
             *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-28
-                * @reference   EN 302 636-4-1 [1], Annex F.4
+                * @reference   ETSI EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_28() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5182,7 +5221,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet with Broadcast destination is triggering contention if
                 *          received for the first time from known sender when IUT is inside the destination area
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF05
              * Initial conditions:
              *  with {
@@ -5210,7 +5249,7 @@ module ItsGeoNetworking_TestCases {
              * </pre>
             *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GBC/AREA/ADV/BV-29
-                * @reference   EN 302 636-4-1 [1], Annex F.4
+                * @reference   ETSI EN 302 636-4-1 [1], Annex F.4
              */
                     testcase TC_GEONW_PON_GBC_AREA_ADV_BV_29() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5249,9 +5288,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.9.2
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.9.2 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.9.2
              */
             testcase TC_GEONW_PON_TSB_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5283,9 +5323,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.9.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5327,9 +5368,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BV-03
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.9.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5359,9 +5401,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BO-04
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.9.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BO_04() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5389,9 +5432,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see     ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.9.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -5435,9 +5479,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BO-07
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.9.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BO_07() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5445,7 +5490,6 @@ module ItsGeoNetworking_TestCases {
                     
             } // End of testcase TC_GEONW_PON_TSB_BO_07
                     
-                
             /**
              * @desc    Check that a received TSB packet is not passed over the Gn SAP if it is received for the second
              *          or more time
@@ -5480,9 +5524,10 @@ module ItsGeoNetworking_TestCases {
              *  	}
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/TSB/BO-08
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.9.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.9.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.9.3
              */
             testcase TC_GEONW_PON_TSB_BO_08() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5517,9 +5562,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/SHB/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.10.2
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.10.2 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.10.2
              */
             testcase TC_GEONW_PON_SHB_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -5547,9 +5593,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/SHB/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.10.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.10.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.10.3
              */
             testcase TC_GEONW_PON_SHB_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -5566,33 +5613,33 @@ module ItsGeoNetworking_TestCases {
                 
                 group gacNonAreaAllForwardingAlgorithm {
 
-                    /**
+               /**
                 * @desc    Check that the protocol header fields (RHL) are correctly updated during a GAC
                 *          forwarding step
                 * <pre>
                 * Pics Selection: PICS_GN_GAC_FWD
                 * Config Id: CF03
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeB
-             *      the IUT having received Beacon information from ItsNodeC
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *      the IUT having received Beacon information from ItsNodeC
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GAC packet from ItsNodeC
-             *              containing TrafficClass.SCF set to 1
+                *              containing TrafficClass.SCF set to 1
                 *              containing Basic Header
                 *                  containing RHL field
                 *                      indicating value HL1 higher than 1
                 *              containing Common Header
                 *                  containing MHL field
                 *                      indicating value MHL1
-             *                  containing DestinationArea
+                *                  containing DestinationArea
                 *                  indicating AREA2
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT retrnasmits the GAC packet
                 *              containing Basic Header
                 *                  containing RHL field
@@ -5602,155 +5649,160 @@ module ItsGeoNetworking_TestCases {
                 *                      indicating value MHL1
                 *              containing DestinationArea
                 *                  indicating AREA2
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/ALL/BV-03
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.6.3 and 10.3.12.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.6.3 and 10.3.12.3 
+                *              ETSI TS 103 836-4-1 [5], clauses 10.3.6.3 and 10.3.12.3
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_ALL_BV_03() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_ALL_BV_03();
                     
                     } // End of testcase TC_GEONW_PON_GAC_NONAREA_ALL_BV_03                    
                 
-            /**
+               /**
                 * @desc    Check that the RHL restriction is correctly handled at a GAC forwarding step
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_FWD
                 * Config Id: CF03
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeB
-             *      the IUT having received Beacon information from ItsNodeC
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *      the IUT having received Beacon information from ItsNodeC
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GAC packet from ItsNodeC
-             *              containing TrafficClass.SCF set to 1
+                *              containing TrafficClass.SCF set to 1
                 *              containing Basic Header
                 *                  containing RHL field
                 *                      indicating 1
                 *              containing GAC Extended Header
-             *                  containing DestinationArea
-             *                      indicating AREA2
-             *      }
-             *      then {
+                *                  containing DestinationArea
+                *                      indicating AREA2
+                *      }
+                *      then {
                 *         the IUT does not retransmit the GAC packet
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/ALL/BO-04
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.6.3 and 10.3.12.3 
+                *              ETSI TS 103 836-4-1 [5], clauses 10.3.6.3 and 10.3.12.3
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_ALL_BO_04() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_ALL_BO_04();
                     
                     } // End of testcase TC_GEONW_PON_GAC_NONAREA_ALL_BO_04
                 
-            /**
+               /**
                 * @desc    Check that a received GAC packet is not passed over the Gn SAP if it is received for the
                 *          first time outside the GAC destination area
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_FWD
                 * Config Id: CF01
-             * Initial conditions:
-             *  with {
+                * Initial conditions:
+                *  with {
                 *      the IUT being in the "initial state"
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GAC packet from ItsNodeB
-             *              containing TrafficClass.SCF set to 1
-             *                  containing DestinationArea
-             *                      indicating AREA2
-             *      }
-             *      then {
+                *              containing TrafficClass.SCF set to 1
+                *                  containing DestinationArea
+                *                      indicating AREA2
+                *      }
+                *      then {
                 *          the IUT does not pass the received GAC packet to any Upper Layer protocol
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/BV-06
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.6.3 and 10.3.12.3 
+                *              ETSI TS 103 836-4-1 [5], clauses 10.3.6.3 and 10.3.12.3
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_ALL_BV_06() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_ALL_BV_06();
                     
                     } // End of testcase TC_GEONW_PON_GAC_NONAREA_ALL_BV_06
                 
-            /**
+               /**
                 * @desc    Check that a received GAC packet is discarded when indicating a too big GeoArea
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_FWD
-             * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB and
+                * Config Id: CF04
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB and
                 *      the IUT having received Beacon information from ItsNodeD
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GAC packet from ItsNodeC
-             *              containing TrafficClass.SCF set to 1
-             *                  containing DestinationArea
+                *              containing TrafficClass.SCF set to 1
+                *                  containing DestinationArea
                 *                  indicating a geoArea bigger than itsGnMaxGeoAreaSize
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT does not retransmit the received GAC packet
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/ALL/BO-09
-                * @reference   EN 302 636-4-1 [1], Annex B.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex B.3 
+                *              ETSI TS 103 836-4-1 [5], Annex B.3
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_ALL_BO_09() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_ALL_BO_09();
                     
                     } // End of testcase TC_GEONW_PON_GAC_NONAREA_ALL_BO_09            
                 
-            /**
+               /**
                 * @desc    Check that a received GAC packet from inside the destination area is discarded if received for 
                 *          the first time from a known sender when IUT is outside the destination area.
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_FWD
-             * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB and
+                * Config Id: CF04
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB and
                 *      the IUT having received Beacon information from ItsNodeC and
                 *      the IUT having received Beacon information from ItsNodeD
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GAC packet from ItsNodeD
-             *              containing TrafficClass.SCF set to 1
+                *              containing TrafficClass.SCF set to 1
                 *              containing GAC Extended Header
-             *                  containing DestinationArea
-             *                      indicating AREA2
-             *      }
-             *      then {
+                *                  containing DestinationArea
+                *                      indicating AREA2
+                *      }
+                *      then {
                 *          the IUT discards the received GAC packet
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/ALL/BV-10
-                * @reference   EN 302 636-4-1 [1], Annex D
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex D 
+                *              ETSI TS 103 836-4-1 [5], Annex D
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_ALL_BV_10() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_ALL_BV_10();
@@ -5761,109 +5813,111 @@ module ItsGeoNetworking_TestCases {
                 
                 group gacNonAreaGreedyForwarding {
                 
-            /**
+               /**
                 * @desc    Check that a GAC request over upper Gn SAP triggers line forwarding if the IUT is outside the Destination Area
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_SRC  AND (PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'GREEDY' OR PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'UNSPECIFIED')
                 * Config Id: CF02
-             * Initial conditions:
-             * with {
-             *    the IUT being in the "initial state" and
+                * Initial conditions:
+                * with {
+                *    the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeD and
                 *      the IUT having received Beacon information from ItsNodeB
-             * }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                * }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT is requested to send a GAC packet
-             *              containing TrafficClass.SCF set to 1
-             *                  containing DestinationArea
-             *                      indicating AREA2
-             *      }
-             *      then {
+                *              containing TrafficClass.SCF set to 1
+                *                  containing DestinationArea
+                *                      indicating AREA2
+                *      }
+                *      then {
                 *          the IUT selects ItsNodeB as the next hop and
                 *          the IUT sends the GAC packet (see note)
                 *              containing DestinationArea
                 *                  indicating AREA2
-             *      }
-             *  }
+                *      }
+                *  }
                 *  NOTE: Next hop ITS Station being identified by the MAC layer address of ItsNodeB
-            *
-             * </pre>
-            *
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/GRD/BV-02
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.12.2, Annex E.2
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.12.2 and Annex E.2 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.12.2 and Annex E.2
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_GRD_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_GRD_BV_01();
                     
                     } // End of testcase TC_GEONW_PON_GAC_NONAREA_GRD_BV_01
                 
-            /**
+               /**
                 * @desc    Check that a received GAC packet is triggering line forwarding if received out of its
                 *          destination area for the first time
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_FWD AND (PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'GREEDY' OR PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'UNSPECIFIED')
-             * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Config Id: CF04
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeB
-             *      the IUT having received Beacon information from ItsNodeD
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *      the IUT having received Beacon information from ItsNodeD
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives a GAC packet from ItsNodeC
-             *              containing TrafficClass.SCF set to 1
-             *                  containing DestinationArea
+                *              containing TrafficClass.SCF set to 1
+                *                  containing DestinationArea
                 *                  indicating AREA2
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT selects ItsNodeB as the next hop and
                 *          the IUT forwards the GAC packet (see note)
-             *      }
-             *  }
+                *      }
+                *  }
                 *  NOTE: Next hop ITS Station being identified by the MAC layer address of ItsNodeB
-            *
-             * </pre>
-            *
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/GRD/BV-02
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3, Annex E.2
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.12.3 and Annex E.2 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.12.3 and Annex E.2
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_GRD_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_GRD_BV_02();
                     
                     } // End of testcase TC_GEONW_PON_GAC_BV_02        
                 
-            /**
+               /**
                 * @desc    Check that a received GAC packet is not triggering line forwarding if received out of its
                 *          destination area for the second or more time
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_FWD AND (PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'GREEDY' OR PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'UNSPECIFIED')
                 * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *      the IUT having received Beacon information from ItsNodeB
                 *      the IUT having received Beacon information from ItsNodeD
                 *      the IUT having received a GAC packet from ItsNodeC
-             *          containing TrafficClass.SCF set to 1
+                *          containing TrafficClass.SCF set to 1
                 *          containing Basic Header
                 *              containing RHL field
                 *                  indicating value HL1 higher than 1
                 *          containing GAC Extended Header
                 *              containing SN field
                 *                  indicating value SN1 and
-             *              containing DestinationArea
+                *              containing DestinationArea
                 *                  indicating AREA2
                 *      the IUT having forwarded the GAC packet
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *          the IUT receives the same GAC packet from other neighbour
                 *              containing Basic Header
                 *                  containing RHL field
@@ -5871,16 +5925,17 @@ module ItsGeoNetworking_TestCases {
                 *              containing GAC Extended Header
                 *                  containing SN field
                 *                      indicating value SN1
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *          the IUT does not forward the received GAC packet
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/GRD/BO-07
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.12.3 and Annex E.2 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.12.3 and Annex E.2
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_GRD_BO_07() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_GRD_BO_07();
@@ -5891,93 +5946,95 @@ module ItsGeoNetworking_TestCases {
 
                 group gacNonAreaContentionBasedForwarding {
                 
-            /**
+               /**
                 * @desc    Check that a GAC request over upper Gn SAP triggers immediate broadcasting of a
                 *           GAC packet if the IUT is outside the Destination Area
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_SRC AND PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF02
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
                 *   the IUT having received Beacon information from ItsNodeD and
                 *   the IUT having received Beacon information from ItsNodeB
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *       the IUT is requested to send a GAC packet
                 *           containing TrafficClass.SCF set to 1
                 *           containing DestinationArea
                 *               indicating AREA2
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *       the IUT broadcasts immediately the GAC packet 
-             *      }
-             *  }
-             * </pre>
-            *
+                *      }
+                *  }
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-01
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.12.2
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.12.2
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.12.2
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_CBF_BV_01();
                     
                     } // End of testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_01                    
                 
-            /**
+               /**
                 * @desc    Check that a received GAC packet is forwarded at the correct time according to the contention 
                 *          based forwarding rules
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_SRC AND PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF03
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB and
                 *   the IUT having received Beacon information from ItsNodeC and
                 *   the distance between IUT and ItsNodeA being 
                 *       less than itsGnDefaultMaxCommunicationRange MIB attribute
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *       the IUT receives a GAC packet addressed to ItsNodeA from ItsNodeC
                 *           containing TrafficClass.SCF set to 1
                 *           containing Basic Header
                 *               containing RHL field
                 *                   indicating value greater than 1
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *       the IUT re-broadcasts the received GAC packet
                 *           upon expiry of calculated CBF delay (see note)
-             *      }
-             *  }
+                *      }
+                *  }
                 * NOTE: The CBF delay timer value is calculated from the itsGnDefaultMaxCommunicationRange, itsGnCbfMinTime, 
                 *       and itsGnCbfMaxTime MIB attributes, and the distance value between IUT and ItsNodeC.  
-            *
-             * </pre>
-            *
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-02
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.12.2, Annex E3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.12.3 and Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.12.3 and Annex E.3
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_CBF_BV_02();
                     
                     } // End of testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_02 
                 
-            /**
+               /**
                 * @desc    Check that GAC packet forwarding correctly avoids packet duplication according to the contention 
                 *          based forwarding rules
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_SRC AND PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF03
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB and
                 *   the IUT having received Beacon information from ItsNodeC and
                 *   the distance between IUT and ItsNodeA being 
                 *       less than the itsGnDefaultMaxCommunicationRange MIB attribute and
@@ -5987,147 +6044,151 @@ module ItsGeoNetworking_TestCases {
                 *           containing RHL field
                 *               indicating value greater than 1 and 
                 *   the IUT having started a CBF timer for this packet (see note)
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *       the IUT receives the same GAC packet from ItsNodeB
                 *           before expiration of the CBF timer
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *       the IUT does not re-broadcast the GAC packet 
-             *      }
-             *  }
+                *      }
+                *  }
                 * NOTE: The CBF delay timer value is calculated from the itsGnDefaultMaxCommunicationRange, itsGnCbfMinTime, 
                 *       and itsGnCbfMaxTime MIB attributes, and the distance value between IUT and ItsNodeC.  
-            *
-             * </pre>
-            *
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-07
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3, Annex E3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.12.3 and Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.12.3 and Annex E.3
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_07() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_CBF_BV_07();
                     
                     } // End of testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_07                     
                 
-            /**
+               /**
                 * @desc    Check that a received GAC packet forwarding is correctly handling the minimum delay value 
                 *          according to the contention based forwarding rules
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_SRC AND PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF03
-             * Initial conditions:
-             *  with {
-             *  	the IUT being in the "initial state" and
-             *  	the IUT having received Beacon information from ItsNodeB and
+                * Initial conditions:
+                *  with {
+                *  	the IUT being in the "initial state" and
+                *  	the IUT having received Beacon information from ItsNodeB and
                 *   the IUT having received Beacon information from ItsNodeC and
                 *   the distance between IUT and ItsNodeC being 
                 *       larger than the itsGnDefaultMaxCommunicationRange MIB attribute
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *  	when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *  	when {
                 *       the IUT receives a GAC packet addressed to ItsNodeA from ItsNodeC
-             *  			containing TrafficClass.SCF set to 1
+                *  			containing TrafficClass.SCF set to 1
                 *           containing Basic Header
                 *               containing RHL field
                 *                   indicating value greater than 1
-             *  	}
-             *  	then {
+                *  	}
+                *  	then {
                 *       the IUT re-broadcasts the received GAC packet
                 *           upon expiry of itsGnCbfMinTime delay
-             *  	}
-             *  }
+                *  	}
+                *  }
                 *  
-             * </pre>
-            *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-20
-                * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3, Annex E3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], clauses 10.3.12.3 and Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], clause 10.3.12.3 and Annex E.3
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_20() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_CBF_BV_20();
                     
                     } // End of testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_20 
                 
-            /**
+               /**
                 * @desc    Check that a received GAC packet is forwarded at the correct time according to the contention 
                 *          based forwarding rules if received for the first time when IUT is outside of the destination area 
                 *          from an unknown sender
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_SRC AND PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'CBF'
                 * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB and
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB and
                 *   the IUT not having received any message from ItsNodeD
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *       the IUT receives a GAC packet generated by ItsNodeC from ItsNodeD
-             *              containing TrafficClass.SCF set to 1
+                *              containing TrafficClass.SCF set to 1
                 *           containing GAC Extended Header
-             *                  containing DestinationArea
+                *                  containing DestinationArea
                 *                   indicating AREA2
-             *      }
-             *      then {
+                *      }
+                *      then {
                 *       the IUT re-broadcasts the GAC packet
                 *           upon expiry of CBF_MAX
-             *      }
-             *  }
-            *
-             * </pre>
-            *
+                *      }
+                *  }
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-21
-                * @reference   EN 302 636-4-1 [1], Annex E3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], Annex E.3
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_21() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_CBF_BV_21();
                     
                     } // End of testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_21                     
                 
-            /**
+               /**
                 * @desc    Check that a received GAC packet is forwarded at the correct time according to the contention 
                 *          based forwarding rules if received for the first time when IUT is outside of the destination area 
                 *          from a known sender having an uncertain position (PAI = 0)
-             * <pre>
+                * <pre>
                 * Pics Selection: PICS_GN_GAC_SRC AND PICS_GN_NON_AREA_FORWARDING_ALGORITHM == 'CBF'
-             * Config Id: CF04
-             * Initial conditions:
-             *  with {
-             *      the IUT being in the "initial state" and
-             *      the IUT having received Beacon information from ItsNodeB and
-             *      the IUT having received Beacon information from ItsNodeD
+                * Config Id: CF04
+                * Initial conditions:
+                *  with {
+                *      the IUT being in the "initial state" and
+                *      the IUT having received Beacon information from ItsNodeB and
+                *      the IUT having received Beacon information from ItsNodeD
                 *       containing Beacon ExtendedHeader 
                 *           containing SOPV field
                 *               containing PAI
                 *                   set to ‘0’
-             *  }
-             * Expected behaviour:
-             *  ensure that {
-             *      when {
+                *  }
+                * Expected behaviour:
+                *  ensure that {
+                *      when {
                 *       the IUT receives a GAC packet generated by ItsNodeC from ItsNodeD
-             *              containing TrafficClass.SCF set to 1
+                *              containing TrafficClass.SCF set to 1
                 *           containing GAC Extended Header
-             *                  containing DestinationArea
-             *                      indicating AREA2
-             *      }
-             *      then {
+                *                  containing DestinationArea
+                *                      indicating AREA2
+                *      }
+                *      then {
                 *       the IUT re-broadcasts the GAC packet
                 *           upon expiry of CBF_MAX
-             *      }
-             *  }
-            *
-             * </pre>
-            *
+                *      }
+                *  }
+                *
+                * </pre>
+                *
                 * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/NONAREA/CBF/BV-22
-                * @reference   EN 302 636-4-1 [1], Annex E3
-             */
+                * @reference   ETSI EN 302 636-4-1 [1], Annex E.3 
+                *              ETSI TS 103 836-4-1 [5], Annex E.3
+                */
                     testcase TC_GEONW_PON_GAC_NONAREA_CBF_BV_22() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
                         f_GEONW_PON_GAC_NONAREA_CBF_BV_22();
@@ -6166,9 +6227,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see     ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/AREA/ALL/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.12.2
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.12.2 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.12.2
              */
                 testcase TC_GEONW_PON_GAC_AREA_ALL_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -6201,9 +6263,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/AREA/ALL/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.12.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.12.3
              */
                 testcase TC_GEONW_PON_GAC_AREA_ALL_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -6234,9 +6297,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/AREA/ALL/BV-05
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.12.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.12.3
              */
                 testcase TC_GEONW_PON_GAC_AREA_ALL_BV_05() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -6281,9 +6345,10 @@ module ItsGeoNetworking_TestCases {
              *      }
              *  }
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/PON/GAC/AREA/ALL/BO-08
-             * @reference   EN 302 636-4-1 [1], clauses 10.3.12.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 10.3.12.3 
+             *              ETSI TS 103 836-4-1 [5], clause 10.3.12.3
              */
                 testcase TC_GEONW_PON_GAC_AREA_ALL_BO_08() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -6334,11 +6399,12 @@ module ItsGeoNetworking_TestCases {
              *  NOTE 1: The amount of stored data exceeds Location Service buffer capacity defined by the
              *          itsGnLocationServicePacketBufferSize MIB parameter
              *  NOTE 2: Buffered packets will be delivered upon reception of LS_REPLY message
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/CAP/LOS/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 7.4.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 8.4.3 
+             *              ETSI TS 103 836-4-1 [5], clause 8.5.3
              */
             testcase TC_GEONW_CAP_LOS_BV_01() runs on ItsGeoNetworking system ItsGeoNetworkingSystem {
                 
@@ -6382,11 +6448,12 @@ module ItsGeoNetworking_TestCases {
              *  NOTE 1: The amount of stored data exceeds UC forwarding packet capacity defined by the
              *          itsGnUcForwardingPacketBufferSize MIB parameter
              *  NOTE 2: Buffered packets will be delivered upon reception of Beacon message from ItsNodeB
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/CAP/FPB/BV-01
-             * @reference   EN 302 636-4-1 [1], clauses 7.5.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 8.5.3 
+             *              ETSI TS 103 836-4-1 [5], clause 8.6.3
              */
             testcase TC_GEONW_CAP_FPB_BV_01() runs on ItsMtc system ItsGeoNetworkingSystem {
                 
@@ -6428,11 +6495,12 @@ module ItsGeoNetworking_TestCases {
              *  NOTE 1: The amount of stored data exceeds BC forwarding buffer capacity defined by the
              *          itsGnBcForwardingPacketBufferSize MIB parameter
              *  NOTE 2: Buffered packets will be delivered upon reception of Beacon message from ItsNodeB
-            *
+             *
              * </pre>
-            *
+             *
              * @see         ETSI TS 102 871-2 V2.2.1 TP/GEONW/CAP/FPB/BV-02
-             * @reference   EN 302 636-4-1 [1], clauses 7.5.3
+             * @reference   ETSI EN 302 636-4-1 [1], clause 8.5.3 
+             *              ETSI TS 103 836-4-1 [5], clause 8.6.3
              */
             testcase TC_GEONW_CAP_FPB_BV_02() runs on ItsMtc system ItsGeoNetworkingSystem {
                 

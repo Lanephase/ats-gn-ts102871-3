@@ -378,7 +378,7 @@ module ItsGeoNetworking_TestControl {
 			
 			if(PICS_GN_AREA_FORWARDING_ALGORITHM == e_advanced) {
 				
-				if(PICS_GN_GBC_FWD) {
+				if(PICS_GN_GBC_FWD and not PICS_ITS_RELEASE_2) {
         			execute(TC_GEONW_PON_GBC_AREA_ADV_BV_21());
         			execute(TC_GEONW_PON_GBC_AREA_ADV_BV_23());
         			execute(TC_GEONW_PON_GBC_AREA_ADV_BV_24());
