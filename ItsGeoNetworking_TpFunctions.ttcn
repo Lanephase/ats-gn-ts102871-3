@@ -3283,7 +3283,6 @@ module ItsGeoNetworking_TpFunctions {
                         f_selfOrClientSyncAndVerdict(c_prDone, e_timeout);
                     }
                 }
-                f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                 
                 // Test Body
                 //Send LS-REPLY after LT2 expiry
