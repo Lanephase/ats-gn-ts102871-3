@@ -17,7 +17,7 @@ module LibItsGeoNetworking_Pics {
         
     // LibIts
     import from LibItsGeoNetworking_TypesAndValues all;
-    import from LibItsExternal_TypesAndValues {type MacAddress};
+    import from LibItsExternal_TypesAndValues all;
     
     group geoNwPics {
         
