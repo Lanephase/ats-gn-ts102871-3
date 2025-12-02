@@ -1,5 +1,5 @@
 /**
- *  @author     ETSI / STF405 / STF449 / STF484 / STF517
+ *  @author     ETSI / STF405 / STF449 / STF484 / STF517 / TTF T036
  *  @version    $Url: https://oldforge.etsi.org/svn/LibIts/tags/20170222_STF527_Final/ttcn/GeoNetworking/LibItsGeoNetworking_Pixits.ttcn $
  *              $Id: LibItsGeoNetworking_Pixits.ttcn,v 1.4 2018/05/31 15:57:10 dte Exp $
  *  @desc       GeoNetworking PICS
@@ -204,4 +204,14 @@ module LibItsGeoNetworking_Pixits {
         
     } // end geoNetworkingPixits
     
+  /**
+   * @desc Multiply timer value by this control factor to increase it 
+   */
+  modulepar float PX_INC_TIMER_CONTROL_FACTOR_INC := 1.10;
+
+  /**
+   * @desc Multiply timer value by this control factor to decrease it 
+   */
+  modulepar float PX_DEC_TIMER_CONTROL_FACTOR := 0.95;
+
 } // end LibItsGeoNetworking_Pixits

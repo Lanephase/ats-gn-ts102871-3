@@ -1,5 +1,5 @@
 /**
- *  @author     ETSI / STF405 / STF449 / STF484 / STF517
+ *  @author     ETSI / STF405 / STF449 / STF484 / STF517 / TTF T036
  *  @version    $Url: https://oldforge.etsi.org/svn/LibIts/tags/20170222_STF527_Final/ttcn/GeoNetworking/LibItsGeoNetworking_Templates.ttcn $
  *              $Id: LibItsGeoNetworking_Templates.ttcn,v 1.5 2018/05/31 15:57:10 dte Exp $
  *  @desc       GeoNetworking Templates
@@ -15,6 +15,9 @@ module LibItsGeoNetworking_Templates {
     import from LibCommon_BasicTypesAndValues all;
     import from LibCommon_DataStrings all;
     
+    // LibHelpers
+    import from LibHelpers_Functions all;
+
     // LibIts
     import from EtsiTs103097Module language "ASN.1:1997" all;
     
@@ -22,22 +25,12 @@ module LibItsGeoNetworking_Templates {
     import from LibItsCommon_TypesAndValues all;
     import from LibItsExternal_TypesAndValues all;
     
-    // LibItsBtp
-    //    import from LibItsBtp_Templates all;
-//    import from LibItsBtp_EncdecDeclarations all;
-    
     // LibItsSecurity
     import from LibItsSecurity_TypesAndValues all;
-//    import from LibItsSecurity_Pixits all;
-    
-    // LibItsIpv6OverGeoNetworking
-    //import from LibItsIpv6OverGeoNetworking_TypesAndValues all;
-    //import from LibItsIpv6OverGeoNetworking_Templates all;
     
     // AtsGeoNetworking
     import from LibItsGeoNetworking_TypesAndValues all;
     import from LibItsGeoNetworking_Pixits all;
-//    import from LibItsGeoNetworking_EncdecDeclarations all;
     
     group geoNwPrimitivesTemplates {
         
@@ -1237,11 +1230,13 @@ module LibItsGeoNetworking_Templates {
         group geoNwPacketShbTemplates {
             
             /**
-             * @desc    Send template for GeoNetworking SHB Packet
+             * @desc    Send template for GeoNetworking SHB Packet (Case ITS G5)
              * @param   p_sourceLongPosVec  Long position vector of source
+             * @param   p_mccMco            Media-dependent data
              */
             template (value) GnNonSecuredPacket m_geoNwShbPacket(
-                in template (value) LongPosVector p_sourceLongPosVec
+                in template (value) LongPosVector p_sourceLongPosVec,
+                in template (value) MccMco p_mccMco
             ) := {
                 commonHeader := valueof(m_commonHeader(
                     PX_GN_UPPER_LAYER,
@@ -1250,26 +1245,96 @@ module LibItsGeoNetworking_Templates {
                     c_defaultHopLimit
                 )),
                 extendedHeader := valueof(m_shbHeader(
-                    p_sourceLongPosVec
+                    p_sourceLongPosVec,
+                    p_mccMco
                 )),
                 payload :=  valueof(char2oct("DEFAULT_PAYLOAD"))
             }
             
             /**
-             * @desc    Receive template for GeoNetworking SHB Packet
-             * @param   p_sourceLongPosVec  Long position vector of source (Default: ?)
-             * @param   p_hopLimit          Maximum number of hops (Default: ?)
+             * @desc    Receive template for GeoNetworking SHB Packet (Case ITS G5)
+             * @param   p_sourceLongPosVec    Long position vector of source (Default: ?)
+             * @param   p_hopLimit            Maximum number of hops (Default: ?)
+             * @param   p_timeSynchronization Media-dependent data
+             * @see ETSI TS 103 836-4-3 V2.1.1 Table 4: Fields of the SHB packet header
              */
             template (present) GnNonSecuredPacket mw_geoNwShbPacket(
                 template (present) LongPosVector p_sourceLongPosVec := ?,
-                template (present) UInt8 p_hopLimit := ?
+                template (present) UInt8 p_hopLimit := ?,
+                template (present) MccMco p_mccMco := ?
             ) := {
                 commonHeader := mw_commonHeaderWithHopLimit(
                     PX_GN_UPPER_LAYER,
                     m_shbHeaderType,
                     p_hopLimit
                 ),
-                extendedHeader := mw_shbHeader(p_sourceLongPosVec),
+                extendedHeader := mw_shbHeader(p_sourceLongPosVec, p_mccMco),
+                payload := *
+            }
+            
+            template (value) MccMco m_mccMco(
+                                             in Oct1 p_cbr_l_0_hop := 'FF'O,
+                                             in Oct1 p_cbr_l_1_hop := 'FF'O,
+                                             in Bit4 p_eirp := '1111'B
+                                             ) := {
+                cbr_l_0_hop := p_cbr_l_0_hop,
+                cbr_l_1_hop := p_cbr_l_1_hop,
+                eirp        := p_eirp,
+                reserved    := '0000'B,
+                reserved1   := '00'O
+            }
+
+            template (present) MccMco mw_mccMco(
+                                                template (present) Oct1 p_cbr_l_0_hop := ?,
+                                                template (present) Oct1 p_cbr_l_1_hop := ?,
+                                                template (present) Bit4 p_eirp := ?
+                                                ) := {
+                cbr_l_0_hop := p_cbr_l_0_hop,
+                cbr_l_1_hop := p_cbr_l_1_hop,
+                eirp        := p_eirp,
+                reserved    := '0000'B,
+                reserved1   := '00'O
+            }
+
+            /**
+             * @desc    Send template for GeoNetworking SHB Packet (Case C-V2X)
+             * @param   p_sourceLongPosVec  Long position vector of source
+             * @param   p_timeSynchronization Media-dependent data
+             */
+            template (value) GnNonSecuredPacket m_geoNwShbPacket_c_v2x(
+                in template (value) LongPosVector p_sourceLongPosVec,
+                in template (value) TimeSynchronization p_timeSynchronization
+            ) := {
+                commonHeader := valueof(m_commonHeader(
+                    PX_GN_UPPER_LAYER,
+                    m_shbHeaderType,
+                    m_trafficClass,
+                    c_defaultHopLimit
+                )),
+                extendedHeader := valueof(m_shbHeader_c_v2x(
+                    p_sourceLongPosVec,
+                    p_timeSynchronization
+                )),
+                payload :=  valueof(char2oct("DEFAULT_PAYLOAD"))
+            }
+            
+            /**
+             * @desc    Receive template for GeoNetworking SHB Packet (Case C-V2X)
+             * @param   p_sourceLongPosVec  Long position vector of source (Default: ?)
+             * @param   p_hopLimit          Maximum number of hops (Default: ?)
+             * @param   p_timeSynchronization Media-dependent data (Default: ?)
+             */
+            template (present) GnNonSecuredPacket mw_geoNwShbPacket_c_v2x(
+                template (present) LongPosVector p_sourceLongPosVec := ?,
+                template (present) UInt8 p_hopLimit := ?,
+                template (present) TimeSynchronization p_timeSynchronization := ?
+            ) := {
+                commonHeader := mw_commonHeaderWithHopLimit(
+                    PX_GN_UPPER_LAYER,
+                    m_shbHeaderType,
+                    p_hopLimit
+                ),
+                extendedHeader := mw_shbHeader_c_v2x(p_sourceLongPosVec, p_timeSynchronization),
                 payload := *
             }
             
@@ -1568,19 +1633,19 @@ module LibItsGeoNetworking_Templates {
             /**
              * @desc    Default send template for traffic class
              */
-            template (value) TrafficClass m_trafficClass ( in SCF p_scf := e_scfEnabled, in ChannelOffload p_ChOff := e_choffDisabled ) := {
-                scf             := p_scf,
-                channelOffload  := p_ChOff,
-                tcId            := 0
+            template (value) TrafficClass m_trafficClass ( in SCF p_scf := e_scfEnabled) := {
+                scf      := p_scf,
+                reserved := e_reserved,
+                tcId     := 0
             }
             
             /**
              * @desc    Receive template for traffic class
              */
-            template TrafficClass mw_trafficClass ( in template(present) SCF p_scf := ?, in template(present) ChannelOffload p_ChOff := ? ) := {
-                scf             := p_scf,
-                channelOffload  := p_ChOff,
-                tcId            := ?
+            template TrafficClass mw_trafficClass ( in template(present) SCF p_scf := ?) := {
+                scf      := p_scf,
+                reserved := e_reserved,
+                tcId     := ?
             }
             
             /**
@@ -2158,28 +2223,62 @@ module LibItsGeoNetworking_Templates {
         group shbHeaderTemplates {
             
             /**
-             * @desc    Send template for SHB header
+             * @desc    Send template for SHB header (Case of ITS G5)
              * @param   p_sourceLongPosVec  Long position vector of sender
+             * @param   p_mccMco Media-dependent functionality
              */
             template (value) ExtendedHeader m_shbHeader(
-                in template (value) LongPosVector p_sourceLongPosVec
+                in template (value) LongPosVector p_sourceLongPosVec,
+                in template (value) MccMco p_mccMco
             ) := {
                 shbHeader := {
                     srcPosVector := p_sourceLongPosVec,
-                    reserved := 0
+                    mediaDependantData := { mccMco := p_mccMco }
                 }
             }
             
             /**
-             * @desc    Receive template for SHB header
+             * @desc    Receive template for SHB header (Case of ITS G5)
              * @param   p_sourceLongPosVec  Long position vector of sender
+             * @param   p_mccMco Media-dependent functionality
              */
             template (present) ExtendedHeader mw_shbHeader(
-                template (present) LongPosVector p_sourceLongPosVec
+                template (present) LongPosVector p_sourceLongPosVec,
+                template (present) MccMco p_mccMco := ?
             ) := {
                 shbHeader := {
                     srcPosVector:= p_sourceLongPosVec,
-                    reserved := ?
+                    mediaDependantData := { mccMco := p_mccMco }
+                }
+            }
+            
+            /**
+             * @desc    Send template for SHB header (Case of C-V2X)
+             * @param   p_sourceLongPosVec  Long position vector of sender
+             * @param   p_timeSynchronization GNSS Time sinchronyzation
+             */
+            template (value) ExtendedHeader m_shbHeader_c_v2x(
+                in template (value) LongPosVector p_sourceLongPosVec,
+                in template (value) TimeSynchronization p_timeSynchronization
+            ) := {
+                shbHeader := {
+                    srcPosVector := p_sourceLongPosVec,
+                    mediaDependantData := { timeSynchronization := p_timeSynchronization }
+                }
+            }
+            
+            /**
+             * @desc    Receive template for SHB header (Case of C-V2X)
+             * @param   p_sourceLongPosVec  Long position vector of sender
+             * @param   p_timeSynchronization GNSS Time sinchronyzation
+             */
+            template (present) ExtendedHeader mw_shbHeader_c_v2x(
+                template (present) LongPosVector p_sourceLongPosVec,
+                template (present) TimeSynchronization p_timeSynchronization := ?
+            ) := {
+                shbHeader := {
+                    srcPosVector:= p_sourceLongPosVec,
+                    mediaDependantData := { timeSynchronization := p_timeSynchronization }
                 }
             }
             

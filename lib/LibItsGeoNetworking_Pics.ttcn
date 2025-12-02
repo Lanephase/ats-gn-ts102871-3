@@ -1,5 +1,5 @@
 /**
- *  @author     ETSI / STF405 / STF449 / STF484 / STF517
+ *  @author     ETSI / STF405 / STF449 / STF484 / STF517 / TTF T036
  *  @version    $URL$
  *              $Id$
  *  @desc       GeoNetworking PICS
@@ -20,6 +20,12 @@ module LibItsGeoNetworking_Pics {
     import from LibItsExternal_TypesAndValues {type MacAddress};
     
     group geoNwPics {
+        
+        /**
+         * @desc Is IUT supports ITS rel.2 ?
+         * @see  ETSI TS 102 871-1 Table 1
+         */
+        modulepar boolean PICS_ITS_RELEASE_2 := true;
         
         /**
          * @desc GeoNetworking address of the GeoAdhoc router
@@ -365,6 +371,12 @@ module LibItsGeoNetworking_Pics {
          */
         modulepar boolean PICS_GN_DAD := true;
 
+        /**
+         * @desc Support for DCC_NET
+         * @see  ETSI TS 102 871-1 Table A.16
+         */
+        modulepar boolean PICS_DCC_NET := true;
+        
          /**
          * @desc MAX_COUNTER used in Advanced GBC forwarding
          * @see  FIXME: not defined as protocol constant in base spec
@@ -375,7 +387,21 @@ module LibItsGeoNetworking_Pics {
          * @desc IUT's Mac address
          */
         modulepar MacAddress PICS_IUT_MAC_ADDRESS := 'FFFFFFFFFFFF'O;
+
+        group radioComm {
+
+            type enumerated RadioAccess {
+                e_its_g5,
+                e_lte_cv2x
+            }
+
+            /**
+            * @desc Does radio communication use ITS-G5 or LTE-V2X?
+            * @see  ETSI TS 102 871-1 Table A.17
+            */
+            modulepar RadioAccess PICS_RADIO_COMM := e_its_g5;
         
+        } // End of group radioComm
     } // end geoNwPics
     
     /**
