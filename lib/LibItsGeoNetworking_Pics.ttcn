@@ -22,12 +22,6 @@ module LibItsGeoNetworking_Pics {
     group geoNwPics {
         
         /**
-         * @desc Is IUT supports ITS rel.2 ?
-         * @see  ETSI TS 102 871-1 Table 1
-         */
-        modulepar boolean PICS_ITS_RELEASE_2 := true;
-        
-        /**
          * @desc GeoNetworking address of the GeoAdhoc router
          * @see  ETSI TS 102 871-1 Table 1
          */

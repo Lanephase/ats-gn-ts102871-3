@@ -4932,7 +4932,7 @@ module ItsGeoNetworking_TestCases {
                 *          contention if received for the first time from an unknown sender when IUT is inside the
                 *          destination area
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF05
              * Initial conditions:
              *  with {
@@ -4973,7 +4973,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet is discarded if received more than MAX_COUNTER
                 *          times when IUT is inside of the destination area
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF06
              * Initial conditions:
              *  with {
@@ -5014,7 +5014,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet is discarded if received more than 1 times when IUT
                 *          is inside of the destination area and inside the sectorial area of the GBC packet Sender
                 * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF05
                 * Initial conditions:
                 *  with {
@@ -5055,7 +5055,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet is triggering contention if received more than 1 times when the IUT
                 *          is inside of the destination area and outside the sectorial area of the GBC packet Sender (Angle_FSR > Angle_TH)
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF06
              * Initial conditions:
              *  with {
@@ -5099,7 +5099,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet is triggering contention if received more than 1 times when IUT
                 *          is inside the destination area and outside the sectorial area of the GBC packet Sender (Dist_R > Dist_F)
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF07
                 * Initial conditions:
                 *  with {
@@ -5143,7 +5143,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet with Unicast MAC destination is triggering line
                 *          forwarding if received for the first time when IUT is inside the destination area
                 * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF05
              * Initial conditions:
              *  with {
@@ -5182,7 +5182,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet with Unicast MAC destination is triggering
                 *           rebroadcast if received for the first time when IUT is inside the destination area.
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF05
              * Initial conditions:
              *  with {
@@ -5221,7 +5221,7 @@ module ItsGeoNetworking_TestCases {
                 * @desc    Check that a received GBC packet with Broadcast destination is triggering contention if
                 *          received for the first time from known sender when IUT is inside the destination area
              * <pre>
-                * Pics Selection: PICS_GN_GBC_FWD AND NOT PICS_ITS_RELEASE_2 AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
+                * Pics Selection: PICS_GN_GBC_FWD AND PICS_GN_AREA_FORWARDING_ALGORITHM == 'ADVANCED'
                 * Config Id: CF05
              * Initial conditions:
              *  with {
