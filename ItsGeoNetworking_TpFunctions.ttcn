@@ -7432,7 +7432,7 @@ module ItsGeoNetworking_TpFunctions {
                             f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                     
                     // Test Body
-                        f_sleepIgnoreDef(int2float(f_getCbfMaxTime())/2000.0);
+                        f_sleepIgnoreDef(int2float(f_getCbfMaxTime())/10000.0);
                     
                     f_sendGeoNetMessage(
                             m_geoNwReq_withLinkLayerDestination(
