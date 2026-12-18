@@ -8767,8 +8767,8 @@ module ItsGeoNetworking_TpFunctions {
                     // Start components
                     v_nodeB := f_getComponent(c_compNodeB);
                     v_nodeD := f_getComponent(c_compNodeD);
-                            v_nodeB.start(f_GEONW_PON_GBC_NONAREA_GRD_BV_02_nodeB());
-                            v_nodeD.start(f_GEONW_PON_GBC_NONAREA_GRD_BV_02_nodeD());
+                            v_nodeB.start(f_GEONW_PON_GBC_NONAREA_GRD_BV_01_nodeB());
+                            v_nodeD.start(f_GEONW_PON_GBC_NONAREA_GRD_BV_01_nodeD());
                     
                     // Synchronization
                     f_serverSync2ClientsAndStop({c_prDone, c_tbDone});
