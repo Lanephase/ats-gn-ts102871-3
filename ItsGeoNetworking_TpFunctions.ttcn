@@ -7953,7 +7953,7 @@ module ItsGeoNetworking_TpFunctions {
                         v_nodeD.start(f_GEONW_PON_GUC_CBF_BV_22_nodeD(v_longPosVectorNodeA));
                     
                     // Synchronization
-                    f_serverSync2ClientsAndStop({c_prDone, c_tbDone});
+                    f_serverSync3ClientsAndStop({c_prDone, c_tbDone});
                     
                     // Cleanup
                         f_cf04Down();
