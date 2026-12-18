@@ -6497,7 +6497,7 @@ module ItsGeoNetworking_TpFunctions {
                 function f_GEONW_PON_GUC_ALL_BV_06() runs on ItsGeoNetworking {
                     
                     // Local variables
-                    var LongPosVector v_longPosVectorNodeA := f_getPosition(c_compNodeA);
+                    var LongPosVector v_longPosVectorNodeA;
                     var template (value) GeoNetworkingPdu v_gnPacket;
                     var integer i;
                     
@@ -6510,6 +6510,7 @@ module ItsGeoNetworking_TpFunctions {
                     
                     // Test component configuration
                     f_cf01Up();
+                    v_longPosVectorNodeA := f_getPosition(c_compNodeA);
                     
                     // Test adapter configuration
                     
