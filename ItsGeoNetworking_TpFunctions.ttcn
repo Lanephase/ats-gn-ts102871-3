@@ -16778,7 +16778,7 @@ module ItsGeoNetworking_TpFunctions {
                     var template (value) GeoNetworkingPdu v_geoNetworkingMsg;
                     var integer v_packetSize := 0;
                     var integer v_nbrOfPackets := 0;
-                    var integer v_payloadSize := f_min(1400, f_getUcForwardingPacketBufferSize() / 10 );
+                    var integer v_payloadSize := f_min(PICS_GN_MAX_SDU_SIZE, f_getUcForwardingPacketBufferSize() / 10 );
                     var octetstring v_payload;
                     const integer c_nbrOfDiscardedMessages := 1;
                     var UInt16 v_sequenceNumberC := f_getInitialSequenceNumber();
@@ -16807,7 +16807,7 @@ module ItsGeoNetworking_TpFunctions {
                     v_packetSize := lengthof(bit2oct(encvalue(v_geoNetworkingMsg)));
                     
                     // Fill the UC forwarding buffer + c_nbrOfDiscardedMessages more message to remove older messages
-                    v_nbrOfPackets := f_getUcForwardingPacketBufferSize() / v_packetSize + c_nbrOfDiscardedMessages + 1;
+                    v_nbrOfPackets := f_getUcForwardingPacketBufferSize() / v_packetSize + c_nbrOfDiscardedMessages;
                     log("*** " & testcasename() & ": " & int2str(v_nbrOfPackets) & " ***");
                     
                     // Start components
@@ -16838,7 +16838,7 @@ module ItsGeoNetworking_TpFunctions {
                     
                     // Local variables
                     var LongPosVector v_longPosVectorNodeA := f_getPosition(c_compNodeA);
-                    var UInt16 v_expectedSeqNumber := p_sequenceNumberC + p_nbrOfDiscardedMessages + 1;
+                    var UInt16 v_expectedSeqNumber := p_sequenceNumberC + p_nbrOfDiscardedMessages;
                     var integer v_nbReceivedMessages := 0;
                     
                     // Preamble
