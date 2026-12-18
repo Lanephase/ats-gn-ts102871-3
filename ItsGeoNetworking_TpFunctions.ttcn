@@ -12084,9 +12084,8 @@ module ItsGeoNetworking_TpFunctions {
                     f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                     
                     // Test Body
-                            for(i:=1; i < f_getAdvancedGbcForwardingMaxCounter(); i:=i+1) {
+                            for(i:=1; i <= f_getAdvancedGbcForwardingMaxCounter(); i:=i+1) {
                                 f_sendGeoNetMessage(m_geoNwReq_linkLayerBroadcast(v_gnPacket));
-                                f_sleepIgnoreDef(0.5);
                             }
                             tc_noac.start;
                             alt {
