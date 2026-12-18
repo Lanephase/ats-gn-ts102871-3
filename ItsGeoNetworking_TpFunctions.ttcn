@@ -14465,6 +14465,7 @@ module ItsGeoNetworking_TpFunctions {
                                 f_computePosition(f_getPosition(c_compNodeB), 1000, 0), 
                                 p_distanceTooBig
                             );
+                            f_selfOrClientSyncAndVerdict(c_prDone, e_success);
                             f_sendGeoNetMessage(
                                 m_geoNwReq_linkLayerBroadcast(
                                     m_geoNwPdu(
@@ -14496,7 +14497,6 @@ module ItsGeoNetworking_TpFunctions {
                     
                             
                             // Test Body
-                            f_selfOrClientSyncAndVerdict(c_tbDone, e_success);
                             
                     // Postamble
                     f_poNeighbour();
